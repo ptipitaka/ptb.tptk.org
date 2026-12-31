@@ -2,7 +2,6 @@
 title: ศัพท์เกี่ยวกับพระวินัย
 lang: th
 description: ดัชนีศัพท์เกี่ยวกับพระวินัย — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'ชื่อคัมภีร์', link: '/word-index/scriptures/' }
 next: { text: 'ประวัติสังเขป อาจารย์สุชีพ', link: '/biography-sujib-punyanubhab/' }
 searchKeywords:

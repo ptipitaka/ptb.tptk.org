@@ -1,0 +1,71 @@
+/**
+ * สไตล์เฉพาะหน้าคณะทำงาน (/working-committee/)
+ * รายชื่อเป็นบัญชีชิดซ้ายแบบปกหลังหนังสือ ไม่ใช้ย่อหน้าเนื้อหา
+ */
+
+.Layout.ptb-page-working-committee .vp-doc .ptb-title-stack {
+  margin-bottom: 1.25rem;
+}
+
+.Layout.ptb-page-working-committee .vp-doc p.ptb-paragraph {
+  text-align: justify;
+  margin-bottom: 1.35rem;
+}
+
+.Layout.ptb-page-working-committee .vp-doc h3.ptb-h-block {
+  margin-top: 1.85rem;
+  margin-bottom: 0.55rem;
+}
+
+.Layout.ptb-page-working-committee .vp-doc .ptb-list {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Layout.ptb-page-working-committee .vp-doc .ptb-list-item {
+  text-align: left;
+  text-justify: auto;
+  text-indent: 0;
+  line-height: 1.7;
+  overflow-wrap: normal;
+  word-break: normal;
+  margin-top: 0.18em !important;
+  margin-bottom: 0.18em !important;
+}
+
+.Layout.ptb-page-working-committee .vp-doc .ptb-list-item--hanging {
+  padding-left: 0;
+  text-indent: 0;
+}
+
+.Layout.ptb-page-working-committee .ptb-committee-name {
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+.Layout.ptb-page-working-committee .ptb-committee-role {
+  font-weight: 400;
+  color: var(--vp-c-text-2);
+}
+
+.Layout.ptb-page-working-committee .ptb-committee-role::before {
+  content: "  ";
+  white-space: pre;
+}
+
+@media (min-width: 720px) {
+  .Layout.ptb-page-working-committee .vp-doc .ptb-list-item {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 719px) {
+  .Layout.ptb-page-working-committee .vp-doc .ptb-list-item {
+    white-space: normal;
+  }
+
+  .Layout.ptb-page-working-committee .ptb-committee-role {
+    display: inline;
+  }
+}

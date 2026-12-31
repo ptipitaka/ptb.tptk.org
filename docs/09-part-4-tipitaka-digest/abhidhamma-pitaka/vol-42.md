@@ -2,7 +2,6 @@
 title: เล่ม ๔๒ ปัฏฐาน ภาค ๓
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๔๒ ปัฏฐาน ภาค ๓
-outline: [2, 6]
 prev: { text: 'เล่ม ๔๑ ปัฏฐาน ภาค ๒', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-41' }
 next: { text: 'เล่ม ๔๓ ปัฏฐาน ภาค ๔', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-43' }
 searchKeywords:
@@ -27,7 +26,7 @@ searchKeywords:
 
 <PtbParagraph>โดยเล่ม ๔๒ อธิบายได้ ๑๐ หมวด เล่ม ๔๓ อธิบายต่ออีก ๔ หมวด อันเป็นตอนจบของธรรมะหมวด ๒ การตั้งวาระในแต่ละหัวข้อ คงตั้งได้ ๗ วาระ เช่นที่ผ่านมาแล้วในพระไตรปิฎก เล่ม ๔๐)</PtbParagraph>
 
-###### ๑. เหตุทุกะ หมวด ๒ แห่งเหตุ<PtbFootnote>เชิงอรรถ ๑ ม.พ.ป.</PtbFootnote> {#1qFWOmFiMF .ptb-h-block}
+<div id="1qFWOmFiMF" class="H7 ptb-h-block">๑. เหตุทุกะ หมวด ๒ แห่งเหตุ<PtbFootnote>เชิงอรรถ ๑ ม.พ.ป.</PtbFootnote></div>
 
 <PtbParagraph class="ptb-paragraph-center-align">(๑) ปฏิจจวาร วาระว่าด้วยการอาศัย</PtbParagraph>
 
@@ -39,7 +38,7 @@ searchKeywords:
 
 <PtbParagraph>ธรรมเป็นเหตุ เป็นปัจจัยของธรรมที่เป็นเหตุ โดยฐานะเป็นปัจจัยคือเหตุ ได้แก่ ความไม่โลภ เป็นปัจจัยของความไม่คิดประทุษร้าย ของความไม่หลง โดยฐานะเป็นปัจจัย คือเหตุ ฯลฯ</PtbParagraph>
 
-###### ๒. สเหตุทุกะ หมวด ๒ แห่งธรรมที่มีเหตุ {#ObpWmpqWUw .ptb-h-block}
+<div id="ObpWmpqWUw" class="H7 ptb-h-block">๒. สเหตุทุกะ หมวด ๒ แห่งธรรมที่มีเหตุ</div>
 
 <PtbParagraph class="ptb-paragraph-center-align">(๑) ปฏิจจวาร วาระว่าด้วยการอาศัย</PtbParagraph>
 
@@ -47,7 +46,7 @@ searchKeywords:
 
 <PtbParagraph>วาระอื่น ๆ อนุโลมตามที่กล่าวมาแล้ว</PtbParagraph>
 
-###### ๓. เหตุสัมปยุตตทุกะ หมวด ๒ แห่งธรรมที่สัมปยุตด้วยเหตุ {#yN1jWlZQsZ .ptb-h-block}
+<div id="yN1jWlZQsZ" class="H7 ptb-h-block">๓. เหตุสัมปยุตตทุกะ หมวด ๒ แห่งธรรมที่สัมปยุตด้วยเหตุ</div>
 
 <PtbParagraph class="ptb-paragraph-center-align">(๑) ปฏิจจวาร วาระว่าด้วยการอาศัย</PtbParagraph>
 
@@ -55,7 +54,7 @@ searchKeywords:
 
 <PtbParagraph>วาระอื่น ๆ อนุโลมตามที่กล่าวมาแล้ว</PtbParagraph>
 
-###### ๔. เหตุสเหตุกทุกะ หมวด ๒ แห่งเหตุและธรรมที่มีเหตุ {#ibJCBYlexE .ptb-h-block}
+<div id="ibJCBYlexE" class="H7 ptb-h-block">๔. เหตุสเหตุกทุกะ หมวด ๒ แห่งเหตุและธรรมที่มีเหตุ</div>
 
 <PtbParagraph class="ptb-paragraph-center-align">(๑) ปฏิจจวาร วาระว่าด้วยการอาศัย</PtbParagraph>
 
@@ -63,7 +62,7 @@ searchKeywords:
 
 <PtbParagraph>วาระอื่น ๆ อนุโลมตามที่กล่าวมาแล้ว</PtbParagraph>
 
-###### ๕. เหตุเหตุสัมปยุตตทุกะ หมวด ๒ แห่งเหตุและธรรมที่สัมปยุตด้วยเหตุ {#CshKOsbgH1 .ptb-h-block}
+<div id="CshKOsbgH1" class="H7 ptb-h-block">๕. เหตุเหตุสัมปยุตตทุกะ หมวด ๒ แห่งเหตุและธรรมที่สัมปยุตด้วยเหตุ</div>
 
 <PtbParagraph class="ptb-paragraph-center-align">(๑) ปฏิจจวาร วาระว่าด้วยการอาศัย</PtbParagraph>
 
@@ -71,7 +70,7 @@ searchKeywords:
 
 <PtbParagraph>วาระอื่น ๆ อนุโลมตามที่กล่าวมาแล้ว</PtbParagraph>
 
-###### ๖. น เหตุสเหตุกทุกะ หมวด ๒ แห่งธรรมที่มิใช่เหตุ แต่มีเหตุ {#9HVXfu7HJQ .ptb-h-block}
+<div id="9HVXfu7HJQ" class="H7 ptb-h-block">๖. น เหตุสเหตุกทุกะ หมวด ๒ แห่งธรรมที่มิใช่เหตุ แต่มีเหตุ</div>
 
 <PtbParagraph class="ptb-paragraph-center-align">(๑) ปฏิจจวาร วาระว่าด้วยการอาศัย</PtbParagraph>
 
@@ -87,7 +86,7 @@ searchKeywords:
 
 ## ธรรมหมวด ๒ {#jUIsvW6cnk .ptb-h-block}
 
-###### ๑. กลุ่มเหตุ หรือเหตุโคจฉกะมี ๖ คู่ {#esiO57BGI2 .ptb-h-sr}
+<div id="esiO57BGI2" class="H7 ptb-h-sr">๑. กลุ่มเหตุ หรือเหตุโคจฉกะมี ๖ คู่</div>
 
 <PtbParagraph>**๑. กลุ่มเหตุ หรือเหตุโคจฉกะมี ๖ คู่**</PtbParagraph>
 
@@ -115,7 +114,7 @@ searchKeywords:
 <PtbListItem markerSpacer>ธรรมที่มิใช่เหตุ และไม่มีเหตุ</PtbListItem>
 </PtbList>
 
-###### ๒. กลุ่มธรรม ๒ ข้อที่ไม่สัมพันธ์กัน คู่น้อย หรือจูฬันตรทุกะมี ๗ คู่ {#rfNvUaif3c .ptb-h-sr}
+<div id="rfNvUaif3c" class="H7 ptb-h-sr">๒. กลุ่มธรรม ๒ ข้อที่ไม่สัมพันธ์กัน คู่น้อย หรือจูฬันตรทุกะมี ๗ คู่</div>
 
 <PtbParagraph>**๒. กลุ่มธรรม ๒ ข้อที่ไม่สัมพันธ์กัน คู่น้อย หรือจูฬันตรทุกะมี ๗ คู่**</PtbParagraph>
 
@@ -149,7 +148,7 @@ searchKeywords:
 <PtbListItem markerSpacer>ธรรมที่บางคนไม่พึงรู้ได้ (เกนจิ น วิญเญยยะ)</PtbListItem>
 </PtbList>
 
-###### ๓. กลุ่มอาสวะ คือกิเลสที่ดองสันดาน หรืออาสวโคจฉกะมี ๖ คู่ {#zdPeK2RkoB .ptb-h-sr}
+<div id="zdPeK2RkoB" class="H7 ptb-h-sr">๓. กลุ่มอาสวะ คือกิเลสที่ดองสันดาน หรืออาสวโคจฉกะมี ๖ คู่</div>
 
 <PtbParagraph>**๓. กลุ่มอาสวะ คือกิเลสที่ดองสันดาน หรืออาสวโคจฉกะมี ๖ คู่**</PtbParagraph>
 
@@ -179,7 +178,7 @@ searchKeywords:
 <PtbListItem markerSpacer>ธรรมที่ไม่สัมปยุตด้วยอาสวะ และไม่มีอาสวะ</PtbListItem>
 </PtbList>
 
-###### ๔. กลุ่มสัญโญชน์ คือกิเลสที่ผูกมัด หรือสัญโญชนโคจฉกะมี ๖ คู่ {#7e0jf6Q5bq .ptb-h-sr}
+<div id="7e0jf6Q5bq" class="H7 ptb-h-sr">๔. กลุ่มสัญโญชน์ คือกิเลสที่ผูกมัด หรือสัญโญชนโคจฉกะมี ๖ คู่</div>
 
 <PtbParagraph>**๔. กลุ่มสัญโญชน์ คือกิเลสที่ผูกมัด หรือสัญโญชนโคจฉกะมี ๖ คู่**</PtbParagraph>
 
@@ -209,7 +208,7 @@ searchKeywords:
 <PtbListItem markerSpacer>ธรรมที่ไม่สัมปยุตด้วยสัญโญชน์ และไม่เป็นที่ตั้งแห่งสัญโญชน์</PtbListItem>
 </PtbList>
 
-###### ๕. กลุ่มคันถะ คือกิเลสที่ร้อยรัด หรือคันถโคจฉกะมี ๖ คู่ {#phSYEqbX9y .ptb-h-sr}
+<div id="phSYEqbX9y" class="H7 ptb-h-sr">๕. กลุ่มคันถะ คือกิเลสที่ร้อยรัด หรือคันถโคจฉกะมี ๖ คู่</div>
 
 <PtbParagraph>**๕. กลุ่มคันถะ คือกิเลสที่ร้อยรัด หรือคันถโคจฉกะมี ๖ คู่**</PtbParagraph>
 
@@ -221,7 +220,7 @@ searchKeywords:
 
 </PtbList>
 
-###### ๖. กลุ่มโอฆะ คือกิเลสที่ทำสัตว์ให้จมลงในวัฏฏะ {#Tc215uzDC7 .ptb-h-sr}
+<div id="Tc215uzDC7" class="H7 ptb-h-sr">๖. กลุ่มโอฆะ คือกิเลสที่ทำสัตว์ให้จมลงในวัฏฏะ</div>
 
 <PtbParagraph>**๖. กลุ่มโอฆะ คือกิเลสที่ทำสัตว์ให้จมลงในวัฏฏะ**</PtbParagraph>
 
@@ -233,7 +232,7 @@ searchKeywords:
 
 </PtbList>
 
-###### ๗. กลุ่มโยคะ คือกิเลสเครื่องประกอบหรือผูกสัตว์ไว้ในวัฏฏะ หรือโยคโคจฉกะ มี ๖ คู่ {#NoDh1m06An .ptb-h-sr}
+<div id="NoDh1m06An" class="H7 ptb-h-sr">๗. กลุ่มโยคะ คือกิเลสเครื่องประกอบหรือผูกสัตว์ไว้ในวัฏฏะ หรือโยคโคจฉกะ มี ๖ คู่</div>
 
 <PtbParagraph>**๗. กลุ่มโยคะ คือกิเลสเครื่องประกอบหรือผูกสัตว์ไว้ในวัฏฏะ หรือโยคโคจฉกะ มี ๖ คู่**</PtbParagraph>
 
@@ -243,7 +242,7 @@ searchKeywords:
 
 </PtbList>
 
-###### ๘. กลุ่มนีวรณ์ คือกิเลสอันกั้นจิต หรือนีวรณโคจฉกะ มี ๖ คู่ {#KcBdIwXWnA .ptb-h-sr}
+<div id="KcBdIwXWnA" class="H7 ptb-h-sr">๘. กลุ่มนีวรณ์ คือกิเลสอันกั้นจิต หรือนีวรณโคจฉกะ มี ๖ คู่</div>
 
 <PtbParagraph>**๘. กลุ่มนีวรณ์ คือกิเลสอันกั้นจิต หรือนีวรณโคจฉกะ มี ๖ คู่**</PtbParagraph>
 
@@ -253,7 +252,7 @@ searchKeywords:
 
 </PtbList>
 
-###### ๙. กลุ่มปรามาส คือกิเลสเครื่องจับต้องในทางที่ผิดความจริง มี ๕ คู่ {#0U4czgx9pJ .ptb-h-sr}
+<div id="0U4czgx9pJ" class="H7 ptb-h-sr">๙. กลุ่มปรามาส คือกิเลสเครื่องจับต้องในทางที่ผิดความจริง มี ๕ คู่</div>
 
 <PtbParagraph>**๙. กลุ่มปรามาส คือกิเลสเครื่องจับต้องในทางที่ผิดความจริง มี ๕ คู่**</PtbParagraph>
 

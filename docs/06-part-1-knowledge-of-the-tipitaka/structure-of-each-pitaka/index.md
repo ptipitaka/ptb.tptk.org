@@ -2,7 +2,6 @@
 title: การจัดหมวดหมู่ของแต่ละปิฎก
 lang: th
 description: อักษรย่อและหมวดหมู่ในวินัย สุตตันตปิฎก อภิธัมมปิฎก ลำดับชั้นคัมภีร์ ปริยัติ ปฏิบัติ ปฏิเวธ คำอธิบายย่อพระไตรปิฎกตามอรรถกถา
-outline: [2, 5]
 pageClass: ptb-page-part-1
 prev: { text: 'การสังคายนา', link: '/part-1-knowledge-of-the-tipitaka/buddhist-councils/' }
 next: { text: 'ภาค ๒ เอกสารทางประวัติศาสตร์', link: '/part-2-historical-documents/' }

@@ -2,7 +2,6 @@
 title: พระคติธรรม
 lang: th
 description: พระคติธรรม — ภาพจดหมาย
-outline: false
 
 # คำค้นเสริม — ชื่อเฉพาะ/คำสำคัญที่ช่วยให้ค้นเจอ
 searchKeywords:
@@ -37,14 +36,3 @@ searchContent: |
   src="/images/00-speech-of-appreciation/speech-of-appreciation.webp"
   alt="พระคติธรรม — จดหมาย"
 />
-
-
-
-<style>
-.image-hint {
-  text-align: center;
-  font-size: 0.9rem;
-  color: var(--vp-c-text-2);
-  margin-top: 1rem;
-}
-</style>

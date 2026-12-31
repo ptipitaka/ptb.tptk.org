@@ -2,7 +2,6 @@
 title: เล่ม ๔๑ ปัฏฐาน ภาค ๒
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๔๑ ปัฏฐาน ภาค ๒
-outline: [2, 6]
 prev: { text: 'เล่ม ๔๐ ปัฏฐาน ภาค ๑', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-40' }
 next: { text: 'เล่ม ๔๒ ปัฏฐาน ภาค ๓', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-42' }
 searchKeywords:

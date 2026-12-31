@@ -2,7 +2,6 @@
 title: ภาค ๕ สารบัญค้นคำ
 lang: th
 description: ภาค ๕ สารบัญค้นคำจำแนกตามหมวดหมู่ — พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'ว่าด้วยบันทึกทางวิชาการ', link: '/on-academic-notes/' }
 next: { text: 'หลักธรรมสำคัญ', link: '/word-index/key-doctrines/' }
 searchKeywords:

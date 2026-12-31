@@ -2,7 +2,6 @@
 title: เศรษฐี คฤหบดี
 lang: th
 description: ดัชนีชื่อบุคคล — เศรษฐี คฤหบดี — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'มหาอำมาตย์', link: '/word-index/persons/maha-amatya/' }
 next: { text: 'อุบาสก', link: '/word-index/persons/upasaka/' }
 searchKeywords:

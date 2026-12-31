@@ -2,7 +2,6 @@
 title: คำนำ
 lang: th
 description: คำนำ และคำชี้แจง ทุกครั้ง — พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 3]
 pageClass: ptb-page-introduction
 
 searchKeywords:

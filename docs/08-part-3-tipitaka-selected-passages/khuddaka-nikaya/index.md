@@ -2,7 +2,6 @@
 title: ขุททกนิกาย (ขุ.)
 lang: th
 description: ขุททกนิกาย (ขุ.) — ข้อความน่ารู้จากพระไตรปิฎก
-outline: [2, 3, 4]
 pageClass: ptb-page-part3-pitaka
 prev: { text: 'ภาค ๓ เกริ่นนำ', link: '/part-3-tipitaka-selected-passages/' }
 

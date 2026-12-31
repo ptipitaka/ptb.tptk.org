@@ -2,7 +2,6 @@
 title: เล่ม ๓๗ กถาวัตถุ
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๓๗ กถาวัตถุ
-outline: [2, 6]
 prev: { text: 'เล่ม ๓๖ ธาตุกถา และ ปุคคลปัญญัตติ', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-36' }
 next: { text: 'เล่ม ๓๘ ยมก ภาค ๑', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-38' }
 searchKeywords:

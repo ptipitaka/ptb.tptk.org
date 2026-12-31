@@ -2,7 +2,6 @@
 title: มหาอำมาตย์
 lang: th
 description: ดัชนีชื่อบุคคล — มหาอำมาตย์ — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'พระราชา', link: '/word-index/persons/rulers/' }
 next: { text: 'เศรษฐี คฤหบดี', link: '/word-index/persons/gahapati/' }
 searchKeywords:

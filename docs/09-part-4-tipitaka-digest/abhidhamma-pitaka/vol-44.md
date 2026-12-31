@@ -2,7 +2,6 @@
 title: เล่ม ๔๔ ปัฏฐาน ภาค ๕
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๔๔ ปัฏฐาน ภาค ๕
-outline: [2, 6]
 prev: { text: 'เล่ม ๔๓ ปัฏฐาน ภาค ๔', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-43' }
 next: { text: 'เล่ม ๔๕ ปัฏฐาน ภาค ๖', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-45' }
 searchKeywords:

@@ -2,7 +2,6 @@
 title: แผนภูมิสังยุตตนิกาย
 lang: th
 description: แผนภูมิสังยุตตนิกาย — ๕ วรรค ๕๖ สังยุตต์ และเล่มพิมพ์ฉบับประชาชน
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๔ อุปริปัณณาสก์', link: '/part-4-tipitaka-digest/sutta-pitaka/majjhima-nikaya/vol-14' }
 next: { text: 'เล่ม ๑๕ สคาถวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-15' }
 searchKeywords:

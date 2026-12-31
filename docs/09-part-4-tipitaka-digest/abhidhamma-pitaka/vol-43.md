@@ -2,7 +2,6 @@
 title: เล่ม ๔๓ ปัฏฐาน ภาค ๔
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๔๓ ปัฏฐาน ภาค ๔
-outline: [2, 6]
 prev: { text: 'เล่ม ๔๒ ปัฏฐาน ภาค ๓', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-42' }
 next: { text: 'เล่ม ๔๔ ปัฏฐาน ภาค ๕', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-44' }
 searchKeywords:
@@ -22,7 +21,7 @@ searchKeywords:
 
 <PtbParagraph>ธรรมหมวด ๒ (ต่อ)</PtbParagraph>
 
-###### ๑๐. กลุ่มธรรม ๒ ข้อที่ไม่สัมพันธ์กัน คู่ใหญ่ หรือมหันตรทุกะ ๑๔ คู่ {#IheK5w0B68 .ptb-h-sr}
+<div id="IheK5w0B68" class="H7 ptb-h-sr">๑๐. กลุ่มธรรม ๒ ข้อที่ไม่สัมพันธ์กัน คู่ใหญ่ หรือมหันตรทุกะ ๑๔ คู่</div>
 
 <PtbParagraph>**๑๐. กลุ่มธรรม ๒ ข้อที่ไม่สัมพันธ์กัน คู่ใหญ่ หรือมหันตรทุกะ ๑๔ คู่**</PtbParagraph>
 
@@ -81,13 +80,13 @@ searchKeywords:
 <PtbListItem markerSpacer>ธรรมที่ไม่ถูกยึดถือ (อนุปาทินนะ)</PtbListItem>
 </PtbList>
 
-###### ๑๑. กลุ่มอุปาทาน หรืออุปาทานโคจฉกะ มี ๖ คู่ {#tl2NPm8Mze .ptb-h-sr}
+<div id="tl2NPm8Mze" class="H7 ptb-h-sr">๑๑. กลุ่มอุปาทาน หรืออุปาทานโคจฉกะ มี ๖ คู่</div>
 
 <PtbParagraph>**๑๑. กลุ่มอุปาทาน หรืออุปาทานโคจฉกะ มี ๖ คู่**</PtbParagraph>
 
 <PtbParagraph>กลุ่มนี้ว่าด้วยอุปาทาน คือกิเลสเป็นเหตุยึดถือ แบ่งออกเป็น ๖ คู่ มีวิธีจัดประเภท เหมือนกลุ่มสัญโญชน์</PtbParagraph>
 
-###### ๑๒. กลุ่มกิเลส หรือกิเลสโคจฉกะ มี ๘ คู่ {#E6SVNoItyT .ptb-h-sr}
+<div id="E6SVNoItyT" class="H7 ptb-h-sr">๑๒. กลุ่มกิเลส หรือกิเลสโคจฉกะ มี ๘ คู่</div>
 
 <PtbParagraph>**๑๒. กลุ่มกิเลส หรือกิเลสโคจฉกะ มี ๘ คู่**</PtbParagraph>
 
@@ -125,7 +124,7 @@ searchKeywords:
 <PtbListItem markerSpacer>ธรรมที่ไม่สัมปยุตด้วยกิเลส และไม่เป็นที่ตั้งแห่งความเศร้าหมอง</PtbListItem>
 </PtbList>
 
-###### ๑๓. กลุ่มธรรม ๒ ข้อรั้งท้าย หรือปิฏฐิทุกะ มี ๑๘ คู่ {#gs1WuwNxg0 .ptb-h-sr}
+<div id="gs1WuwNxg0" class="H7 ptb-h-sr">๑๓. กลุ่มธรรม ๒ ข้อรั้งท้าย หรือปิฏฐิทุกะ มี ๑๘ คู่</div>
 
 <PtbParagraph>**๑๓. กลุ่มธรรม ๒ ข้อรั้งท้าย หรือปิฏฐิทุกะ มี ๑๘ คู่**</PtbParagraph>
 

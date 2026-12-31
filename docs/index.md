@@ -2,7 +2,6 @@
 title: หน้าหลัก
 lang: th
 description: พระไตรปิฎกฉบับสำหรับประชาชน (PTF 4th Edition) — เว็บหนังสือ
-outline: false
 pageClass: index-page
 ---
 

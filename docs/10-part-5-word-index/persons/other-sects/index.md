@@ -2,7 +2,6 @@
 title: บุคคลในลัทธิอื่น
 lang: th
 description: ดัชนีชื่อบุคคล — บุคคลในลัทธิอื่น — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'เทวดา', link: '/word-index/persons/devas/' }
 next: { text: 'ชื่อสถานที่', link: '/word-index/places/' }
 searchKeywords:

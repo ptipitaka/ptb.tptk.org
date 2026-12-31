@@ -2,7 +2,6 @@
 title: ชื่อบุคคล
 lang: th
 description: ดัชนีชื่อบุคคลสำคัญในพระไตรปิฎก — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'ศัพท์ธรรมะ', link: '/word-index/doctrinal-terms/' }
 next: { text: 'พระพุทธเจ้า', link: '/word-index/persons/buddha/' }
 searchKeywords:

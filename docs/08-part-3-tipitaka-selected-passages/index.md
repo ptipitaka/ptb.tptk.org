@@ -2,7 +2,6 @@
 title: ภาค ๓ ข้อความน่ารู้จากพระไตรปิฎก
 lang: th
 description: คัดข้อความจากพระไตรปิฎกตามอักษรย่อชื่อคัมภีร์ — วินัย สุตตันตะ อภิธรรม
-outline: [2, 3]
 pageClass: ptb-page-part3-index
 prev: { text: 'ส่วนที่ ๓ เอกสารในรัชกาลที่ ๗', link: '/part-2-historical-documents/section-3/' }
 

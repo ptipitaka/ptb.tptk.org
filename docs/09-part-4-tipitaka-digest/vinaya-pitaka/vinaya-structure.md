@@ -2,7 +2,6 @@
 title: แผนภูมิวินัยปิฎก
 lang: th
 description: แผนภูมิวินัยปิฎก ๕ คัมภีร์ — ตามหน้า ๓๗๖ ฉบับพิมพ์
-outline: [2, 6]
 prev: { text: 'ภาค ๔ ความย่อแห่งพระไตรปิฎก', link: '/part-4-tipitaka-digest/' }
 next: { text: 'เล่ม ๑ มหาวิภังค์ ภาค ๑', link: '/part-4-tipitaka-digest/vinaya-pitaka/vol-01' }
 searchKeywords:
@@ -16,7 +15,7 @@ searchKeywords:
   - ปริวาร
 ---
 
-### แผนภูมิวินัยปิฎก {style="display:none"}
+## แผนภูมิวินัยปิฎก {style="display:none"}
 
 <div class="ptb-svg-wrap">
   <object
@@ -29,6 +28,13 @@ searchKeywords:
 <PtbParagraph>วินัยปิฎกมี ๕ คัมภีร์ จัดพิมพ์เป็นคัมภีร์ ๘ เล่ม เรียกย่อ ๆ ว่า อา ปา ม จุ ป คือพระไตรปิฎกเล่ม ๑ ถึงเล่ม ๘ เรียงลำดับเล่มคัมภีร์ดังนี้</PtbParagraph>
 
 <table class="ptb-part4-vinaya-vols-table">
+<thead>
+<tr>
+<th>คัมภีร์</th>
+<th>ภาค</th>
+<th>เล่ม</th>
+</tr>
+</thead>
 <tbody>
 <tr>
 <td><strong>มหาวิภังค์</strong></td>

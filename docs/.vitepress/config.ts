@@ -142,7 +142,7 @@ export default defineConfig({
     '14-peoples-tipitaka-foundation/index.md': 'peoples-tipitaka-foundation/index.md',
   },
   themeConfig: {
-    outline: 'deep',
+    outline: [2, 5],
     outlineTitle: 'ในหน้านี้',
     search: {
       provider: 'local',

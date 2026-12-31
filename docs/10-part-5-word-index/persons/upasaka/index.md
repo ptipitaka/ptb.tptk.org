@@ -2,7 +2,6 @@
 title: อุบาสก
 lang: th
 description: ดัชนีชื่อบุคคล — อุบาสก — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'เศรษฐี คฤหบดี', link: '/word-index/persons/gahapati/' }
 next: { text: 'อุบาสิกา', link: '/word-index/persons/upasika/' }
 searchKeywords:

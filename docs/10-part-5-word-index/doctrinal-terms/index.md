@@ -2,7 +2,6 @@
 title: ศัพท์ธรรมะ
 lang: th
 description: ดัชนีศัพท์ธรรมะ — รวมประมวลศัพท์และประมวลธรรม จัดกลุ่มตามพจนานุกรม — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'หลักธรรมสำคัญ', link: '/word-index/key-doctrines/' }
 next: { text: 'ชื่อบุคคล', link: '/word-index/persons/' }
 searchKeywords:

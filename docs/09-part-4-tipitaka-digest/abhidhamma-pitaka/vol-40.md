@@ -2,7 +2,6 @@
 title: เล่ม ๔๐ ปัฏฐาน ภาค ๑
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๔๐ ปัฏฐาน ภาค ๑
-outline: [2, 6]
 prev: { text: 'เล่ม ๓๙ ยมก ภาค ๒', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-39' }
 next: { text: 'เล่ม ๔๑ ปัฏฐาน ภาค ๒', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-41' }
 searchKeywords:

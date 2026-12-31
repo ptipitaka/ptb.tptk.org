@@ -444,7 +444,7 @@ function renderMarkdown(text: string): string {
   height: 56px;
   border-radius: 50%;
   border: none;
-  background: var(--vp-c-brand-1, #3451b2);
+  background: var(--vp-c-brand-1);
   color: #fff;
   cursor: pointer;
   display: flex;
@@ -487,7 +487,7 @@ function renderMarkdown(text: string): string {
   justify-content: space-between;
   padding: 0.85rem 1rem;
   border-bottom: 1px solid var(--vp-c-divider);
-  background: var(--vp-c-bg-soft, #f6f6f7);
+  background: var(--vp-c-bg-soft);
 }
 
 .ptb-chat-header strong {
@@ -537,14 +537,14 @@ function renderMarkdown(text: string): string {
 
 .ptb-chat-msg--user {
   align-self: flex-end;
-  background: var(--vp-c-brand-1, #3451b2);
+  background: var(--vp-c-brand-1);
   color: #fff;
   border-bottom-right-radius: 4px;
 }
 
 .ptb-chat-msg--assistant {
   align-self: flex-start;
-  background: var(--vp-c-bg-soft, #f6f6f7);
+  background: var(--vp-c-bg-soft);
   color: var(--vp-c-text-1);
   border-bottom-left-radius: 4px;
 }
@@ -652,7 +652,7 @@ function renderMarkdown(text: string): string {
 .ptb-chat-send {
   appearance: none;
   border: none;
-  background: var(--vp-c-brand-1, #3451b2);
+  background: var(--vp-c-brand-1);
   color: #fff;
   border-radius: 8px;
   width: 40px;

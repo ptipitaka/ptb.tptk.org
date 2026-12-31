@@ -2,7 +2,6 @@
 title: เล่ม ๓๘ ยมก ภาค ๑
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๓๘ ยมก ภาค ๑
-outline: [2, 6]
 prev: { text: 'เล่ม ๓๗ กถาวัตถุ', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-37' }
 next: { text: 'เล่ม ๓๙ ยมก ภาค ๒', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-39' }
 searchKeywords:
@@ -15,7 +14,7 @@ searchKeywords:
 
 # เล่ม ๓๘ ยมก ภาค ๑ {#DRgTXovJVD .ptb-h-block}
 
-## ภาพรวม {#epCQcSH1JQ .ptb-h-block}
+## ภาพรวม {#epCQcSH1JQ .ptb-h-block .ptb-h-lead}
 
 <PtbParagraph>คำอธิบายเรื่องคัมภีร์ยมก</PtbParagraph>
 
@@ -51,11 +50,11 @@ searchKeywords:
 
 </PtbList>
 
-## ขยายความ {#Q3ofetbwlt .ptb-h-block}
+## ขยายความ {#Q3ofetbwlt .ptb-h-block .ptb-h-lead .ptb-h-expand}
 
 <PtbParagraph>(ต่อไปนี้จะขยายความอย่างย่อ ๆ พอให้เห็นว่า หัวข้อธรรมที่เป็นคู่ทั้งเจ็ด ในคัมภีร์ยมก ภาค ๑ หรือในเล่ม ๓๘ นั้น มีข้อความอย่างไรต่อไป)</PtbParagraph>
 
-## ๑. มูลยมก {#qAU2aF1lyN .ptb-h-block}
+### ๑. มูลยมก {#qAU2aF1lyN .ptb-h-block}
 
 <PtbSubtitle>(ธรรมเป็นคู่อันเป็นมูล)</PtbSubtitle>
 
@@ -117,13 +116,13 @@ searchKeywords:
 
 <PtbParagraph>ข้อสังเกตเรื่องธรรมอันเป็นคู่ หัวเรื่องของพระไตรปิฎกเล่มนี้ คือ ยมก ได้แก่ธรรมที่เป็นคู่ ทำให้น่าค้นหาว่า เป็นคู่อย่างไร อยู่ที่ไหน ก็จะเห็นได้ว่า ในบทตั้งก็ตาม ในบทอธิบาย ก็ตาม จะกล่าวว่า ธรรมที่เป็นอย่างนี้ จะเป็นอย่างนั้น หรือธรรมที่เป็นอย่างนั้น ชื่อว่าเป็นอย่างนี้ด้วย มีลักษณะเข้าคู่เสมอ)</PtbParagraph>
 
-## ๒. ขันธยมก {#DZMn4gfVBd .ptb-h-block}
+### ๒. ขันธยมก {#DZMn4gfVBd .ptb-h-block}
 
 <PtbSubtitle>(ธรรมเป็นคู่คือขันธ์)</PtbSubtitle>
 
 <PtbParagraph>ในหมวดนี้เปลี่ยนวิธีกำหนดหัวข้อใหม่ ๓ วาร คือ (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้</PtbParagraph>
 
-### (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ {#kWp9mNz2Qx .ptb-h-sr}
+#### (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ {#kWp9mNz2Qx .ptb-h-sr}
 
 <PtbList indentLevel="2">
 
@@ -151,13 +150,13 @@ searchKeywords:
 
 </PtbList>
 
-### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#rT7vHJ3sL0 .ptb-h-sr}
+#### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#rT7vHJ3sL0 .ptb-h-sr}
 
 <PtbParagraph>(๒) ปวัตติวาร วาระว่าด้วยความเป็นไป แบ่งออกเป็น ๓ ส่วนย่อย คือ (๑) อุปปาทวาร วาระว่าด้วยความเกิดขึ้น (๒) นิโรธวาร วาระว่าด้วยความดับ (๓) อุปปาทนิโรธวาร วาระว่าด้วยความเกิดความดับ</PtbParagraph>
 
 <PtbList indentLevel="0.8" markerWidth="4ch" class="ptb-list--marker-right">
 
-#### ก. อุปปาทวาร {#Bm4Fqc8Ydn .ptb-h-sr}
+##### ก. อุปปาทวาร {#Bm4Fqc8Ydn .ptb-h-sr}
 
 <PtbListItem marker="ก.">อุปปาทวาร</PtbListItem>
 
@@ -173,7 +172,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>ส่วนผู้ที่เกิดมีขันธ์ ๕ ย่อมมีทั้งเวทนาขันธ์ ทั้งรูปขันธ์เกิดขึ้น ฯลฯ</PtbListItem>
 
-#### ข. นิโรธวาร {#jHy62KpLWs .ptb-h-sr}
+##### ข. นิโรธวาร {#jHy62KpLWs .ptb-h-sr}
 
 <PtbListItem marker="ข.">นิโรธวาร</PtbListItem>
 
@@ -189,7 +188,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>ส่วนผู้กำลังเคลื่อนจากขันธ์ ๕ เวทนาขันธ์ย่อมดับ รูปขันธ์ย่อมดับ ฯลฯ</PtbListItem>
 
-#### ค. อุปปาทนิโรธวาร {#Xn9Qw3RtMv .ptb-h-sr}
+##### ค. อุปปาทนิโรธวาร {#Xn9Qw3RtMv .ptb-h-sr}
 
 <PtbListItem marker="ค.">อุปปาทนิโรธวาร</PtbListItem>
 
@@ -199,7 +198,7 @@ searchKeywords:
 
 </PtbList>
 
-### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#pLz7Fk2NhJ .ptb-h-sr}
+#### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#pLz7Fk2NhJ .ptb-h-sr}
 
 <PtbParagraph>(๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้</PtbParagraph>
 
@@ -215,13 +214,13 @@ searchKeywords:
 
 </PtbList>
 
-## ๓. อายตนยมก {#CF6sWVRTOX .ptb-h-block}
+### ๓. อายตนยมก {#CF6sWVRTOX .ptb-h-block}
 
 <PtbSubtitle>(ธรรมเป็นคู่คืออายตนะ)</PtbSubtitle>
 
 <PtbParagraph>ในหมวดนี้ มีหัวข้อเช่นเดียวกับขันธยมก คือ (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้</PtbParagraph>
 
-#### (๑) ปัณณัตติวาร วาระว่าด้วยการบัญญัติ {#cDf8Vb4Gty .ptb-h-sr}
+##### (๑) ปัณณัตติวาร วาระว่าด้วยการบัญญัติ {#cDf8Vb4Gty .ptb-h-sr}
 
 <PtbParagraph>คือข้อนัดหมายกันรู้ คือ อายตนะ (ที่ต่อ) มี ๑๒ ได้แก่ อายตนะ คือ ตา หู จมูก ลิ้น กาย รูป เสียง กลิ่น รส โผฏฐัพพะ ใจ ธรรม</PtbParagraph>
 
@@ -235,13 +234,13 @@ searchKeywords:
 
 </PtbList>
 
-#### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#Zs5Nm1KpRq .ptb-h-sr}
+##### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#Zs5Nm1KpRq .ptb-h-sr}
 
 <PtbParagraph>แบ่งออกเป็น ๓ ส่วนย่อย เช่นเดียวกับในขันธยมก ดังต่อไปนี้</PtbParagraph>
 
 <PtbList indentLevel="0.8" markerWidth="4ch" class="ptb-list--marker-right">
 
-##### ก. อุปปาทวาร {#wHa6Yt9JxC .ptb-h-sr}
+###### ก. อุปปาทวาร {#wHa6Yt9JxC .ptb-h-sr}
 
 <PtbListItem marker="ก.">อุปปาทวาร วาระว่าด้วยความเกิดขึ้น</PtbListItem>
 
@@ -257,7 +256,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>ผู้ใดเกิดเป็นสัตว์ที่มีอายตนะคือหู และอายตนะคือตา ย่อมมีทั้งอายตนะคือหู ทั้งอายตนะคือตา เกิดขึ้น ฯลฯ</PtbListItem>
 
-##### ข. นิโรธวาร {#uE3Bs7LwPo .ptb-h-sr}
+###### ข. นิโรธวาร {#uE3Bs7LwPo .ptb-h-sr}
 
 <PtbListItem marker="ข.">นิโรธวาร วาระว่าด้วยความดับ</PtbListItem>
 
@@ -273,7 +272,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>ส่วนผู้ที่กำลังจะเคลื่อนจากความเป็นสัตว์ที่มีทั้งหูทั้งตา อายตนะคือหูและอายตนะคือตาย่อมดับ ฯลฯ</PtbListItem>
 
-##### ค. อุปปาทนิโรธวาร {#iV2Mx8NqAd .ptb-h-sr}
+###### ค. อุปปาทนิโรธวาร {#iV2Mx8NqAd .ptb-h-sr}
 
 <PtbListItem marker="ค.">อุปปาทนิโรธวาร วาระว่าด้วยความเกิดความดับ</PtbListItem>
 
@@ -283,7 +282,7 @@ searchKeywords:
 
 </PtbList>
 
-#### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#gK4Jf5TzWy .ptb-h-sr}
+##### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#gK4Jf5TzWy .ptb-h-sr}
 
 <PtbParagraph>(๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้</PtbParagraph>
 
@@ -295,7 +294,7 @@ searchKeywords:
 
 </PtbList>
 
-## ๔. ธาตุยมก {#7YNPXY6hp9 .ptb-h-block}
+### ๔. ธาตุยมก {#7YNPXY6hp9 .ptb-h-block}
 
 <PtbSubtitle>(ธรรมเป็นคู่คือธาตุ)</PtbSubtitle>
 
@@ -311,11 +310,11 @@ searchKeywords:
 
 <PtbParagraph>มโนธาตุ (ธาตุคือใจ) มโนวิญญาณธาตุ (ธาตุรู้ทางใจ) ธัมมธาตุ (ธาตุคือสิ่งที่รู้ได้ด้วยใจ)</PtbParagraph>
 
-## ๕. สัจจยมก {#eqV58OabBB .ptb-h-block}
+### ๕. สัจจยมก {#eqV58OabBB .ptb-h-block}
 
 <PtbSubtitle>(ธรรมเป็นคู่คือความจริง)</PtbSubtitle>
 
-### (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ {#oP9Hc3RvLm .ptb-h-sr}
+#### (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ {#oP9Hc3RvLm .ptb-h-sr}
 
 <PtbParagraph>(๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ อริยสัจจ์มี ๔ คือ</PtbParagraph>
 
@@ -343,7 +342,7 @@ searchKeywords:
 
 </PtbList>
 
-### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#nYt6Qz2BkX .ptb-h-sr}
+#### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#nYt6Qz2BkX .ptb-h-sr}
 
 <PtbParagraph>(๒) ปวัตติวาร วาระว่าด้วยความเป็นไป</PtbParagraph>
 
@@ -379,7 +378,7 @@ searchKeywords:
 
 </PtbList>
 
-### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#dW8Mp4JnFs .ptb-h-sr}
+#### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#dW8Mp4JnFs .ptb-h-sr}
 
 <PtbParagraph>(๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้</PtbParagraph>
 
@@ -391,11 +390,11 @@ searchKeywords:
 
 </PtbList>
 
-## ๖. สังขารยมก {#bvEWLGz4VT .ptb-h-block}
+### ๖. สังขารยมก {#bvEWLGz4VT .ptb-h-block}
 
 <PtbSubtitle>(ธรรมเป็นคู่คือสังขาร หรือเครื่องปรุง)</PtbSubtitle>
 
-### (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ {#aR5Lw7CvTg .ptb-h-sr}
+#### (๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ {#aR5Lw7CvTg .ptb-h-sr}
 
 <PtbParagraph>(๑) ปัณณัตติวาร วาระว่าด้วยบัญญัติ สังขารมี ๓ คือ</PtbParagraph>
 
@@ -415,13 +414,13 @@ searchKeywords:
 
 </PtbList>
 
-### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#fH2Bx9YmZu .ptb-h-sr}
+#### (๒) ปวัตติวาร วาระว่าด้วยความเป็นไป {#fH2Bx9YmZu .ptb-h-sr}
 
-### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#eQ6Np1KsVo .ptb-h-sr}
+#### (๓) ปริญญาวาร วาระว่าด้วยการกำหนดรู้ {#eQ6Np1KsVo .ptb-h-sr}
 
 <PtbParagraph>(๒) ปวัตติวาร และ (๓) ปริญญาวารมีทำนองเดียวกับที่เคยกล่าวมาแล้ว</PtbParagraph>
 
-## ๗. อนุสยยมก {#4VyRcVrm7S .ptb-h-block}
+### ๗. อนุสยยมก {#4VyRcVrm7S .ptb-h-block}
 
 <PtbSubtitle>(ธรรมเป็นคู่คืออนุสัย)</PtbSubtitle>
 
@@ -485,7 +484,7 @@ searchKeywords:
 
 <PtbList indentLevel="0.5">
 
-### (๑) อนุสยวาร {#zL3sZpAb70 .ptb-h-sr}
+#### (๑) อนุสยวาร {#zL3sZpAb70 .ptb-h-sr}
 
 <PtbListItem marker="(๑)">อนุสยวาร วาระว่าด้วยกิเลสที่นอนเนื่องในสันดาน หรือที่แฝงตัวตาม</PtbListItem>
 
@@ -497,7 +496,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer indentLevel="1.5">อนุสัยคือกามราคะของผู้นั้นย่อมแฝงตัวตาม ใช่หรือไม่ ใช่ ฯลฯ</PtbListItem>
 
-### (๒) สานุสยวาร {#OKTZHOEz68 .ptb-h-sr}
+#### (๒) สานุสยวาร {#OKTZHOEz68 .ptb-h-sr}
 
 <PtbListItem marker="(๒)">สานุสยวาร วาระว่าด้วยบุคคลผู้มีอนุสัย</PtbListItem>
 
@@ -505,7 +504,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>อนึ่ง ผู้ใดมีอนุสัยเป็นปฏิฆานุสัย ผู้นั้นย่อมมีอนุสัยเป็นกามราคานุสัย ใช่หรือไม่ ใช่ ฯลฯ</PtbListItem>
 
-### (๓) ปชหนวาร {#xyEpyb3vSt .ptb-h-sr}
+#### (๓) ปชหนวาร {#xyEpyb3vSt .ptb-h-sr}
 
 <PtbListItem marker="(๓)">ปชหนวาร วาระว่าด้วยการละ</PtbListItem>
 
@@ -513,7 +512,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>อนึ่ง ผู้ใดละปฏิฆานุสัยได้ ผู้นั้นย่อมละกามราคานุสัยได้ ใช่หรือไม่ ใช่ ฯลฯ</PtbListItem>
 
-### (๔) ปริญญาวาร {#iHzJVyqX9A .ptb-h-sr}
+#### (๔) ปริญญาวาร {#iHzJVyqX9A .ptb-h-sr}
 
 <PtbListItem marker="(๔)">ปริญญาวาร วาระว่าด้วยการกำหนดรู้</PtbListItem>
 
@@ -521,7 +520,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>ผู้ใดกำหนดรู้ปฏิฆานุสัย ผู้นั้นย่อมกำหนดรู้กามราคานุสัย ใช่หรือไม่ ใช่ ฯลฯ</PtbListItem>
 
-### (๕) ปหีนวาร {#6rCz5YqDYt .ptb-h-sr}
+#### (๕) ปหีนวาร {#6rCz5YqDYt .ptb-h-sr}
 
 <PtbListItem marker="(๕)">ปหีนวาร วาระว่าด้วยอนุสัยที่ละได้แล้ว</PtbListItem>
 
@@ -529,7 +528,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>ปฏิฆานุสัยอันผู้ใดละได้แล้ว กามราคานุสัยอันผู้นั้นละได้แล้ว ใช่หรือไม่ ใช่ ฯลฯ</PtbListItem>
 
-### (๖) อุปปัชชนวาร {#Dwha5EKKic .ptb-h-sr}
+#### (๖) อุปปัชชนวาร {#Dwha5EKKic .ptb-h-sr}
 
 <PtbListItem marker="(๖)">อุปปัชชนวาร วาระว่าด้วยการเกิดขึ้น</PtbListItem>
 
@@ -537,7 +536,7 @@ searchKeywords:
 
 <PtbListItem markerSpacer>ปฏิฆานุสัยเกิดแก่ผู้ใด กามราคานุสัยย่อมเกิดแก่ผู้นั้น ใช่หรือไม่ ใช่ ฯลฯ</PtbListItem>
 
-### (๗) ธาตุวาร {#WrMHjznpUF .ptb-h-sr}
+#### (๗) ธาตุวาร {#WrMHjznpUF .ptb-h-sr}
 
 <PtbListItem marker="(๗)">ธาตุวาร วาระว่าด้วยธาตุ</PtbListItem>
 

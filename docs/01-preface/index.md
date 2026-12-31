@@ -2,7 +2,6 @@
 title: คำปรารภ
 lang: th
 description: คำปรารภ — พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 2]
 pageClass: ptb-page-preface
 
 searchKeywords:

@@ -2,7 +2,6 @@
 title: หลักธรรมสำคัญ
 lang: th
 description: ดัชนีหลักธรรมสำคัญในพระพุทธศาสนา — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'เกริ่นนำ', link: '/word-index/' }
 next: { text: 'ศัพท์ธรรมะ', link: '/word-index/doctrinal-terms/' }
 searchKeywords:

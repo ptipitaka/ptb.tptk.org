@@ -2,7 +2,6 @@
 title: เล่ม ๔๕ ปัฏฐาน ภาค ๖
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๔๕ ปัฏฐาน ภาค ๖
-outline: [2, 6]
 prev: { text: 'เล่ม ๔๔ ปัฏฐาน ภาค ๕', link: '/part-4-tipitaka-digest/abhidhamma-pitaka/vol-44' }
 next: { text: 'ว่าด้วยบันทึกทางวิชาการ', link: '/on-academic-notes/' }
 searchKeywords:

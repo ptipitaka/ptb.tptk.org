@@ -2,7 +2,6 @@
 title: พระภิกษุณี
 lang: th
 description: ดัชนีชื่อบุคคล — พระภิกษุณี — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'พระภิกษุ', link: '/word-index/persons/bhikkhu/' }
 next: { text: 'พระราชา', link: '/word-index/persons/rulers/' }
 searchKeywords:

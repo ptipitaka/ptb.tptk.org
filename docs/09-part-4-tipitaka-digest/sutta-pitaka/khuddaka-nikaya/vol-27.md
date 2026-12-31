@@ -2,7 +2,6 @@
 title: เล่ม ๒๗ ชาดก ภาค ๑
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๒๗ ชาดก ภาค ๑
-outline: [2, 6]
 prev: { text: 'เล่ม ๒๖ วิมานวัตถุ เปตวัตถุ เถรคาถา เถรีคาถา', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-26' }
 next: { text: 'เล่ม ๒๘ ชาดก ภาค ๒', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-28' }
 searchKeywords:

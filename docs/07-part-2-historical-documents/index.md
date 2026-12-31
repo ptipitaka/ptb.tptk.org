@@ -2,7 +2,6 @@
 title: ภาค ๒ ว่าด้วยเอกสารทางประวัติศาสตร์
 lang: th
 description: ภาค ๒ ว่าด้วยเอกสารทางประวัติศาสตร์ เกี่ยวกับการชำระ การจารึก และการพิมพ์พระไตรปิฎกในประเทศไทย
-outline: [2, 3]
 prev: {
   text: 'การจัดหมวดหมู่ของแต่ละปิฎก',
   link: '/part-1-knowledge-of-the-tipitaka/structure-of-each-pitaka/',

@@ -2,7 +2,6 @@
 title: แผนภูมิทีฆนิกาย
 lang: th
 description: แผนภูมิทีฆนิกาย — ๓ วรรค ๓๔ พระสูตร และเล่มพิมพ์ฉบับประชาชน
-outline: [2, 6]
 prev: { text: 'แผนภูมิสุตตันตปิฎก', link: '/part-4-tipitaka-digest/sutta-pitaka/suttanta-structure' }
 next: { text: 'เล่ม ๙ สีลขันธวัคค์', link: '/part-4-tipitaka-digest/sutta-pitaka/digha-nikaya/vol-09' }
 searchKeywords:

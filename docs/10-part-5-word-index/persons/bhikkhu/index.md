@@ -2,7 +2,6 @@
 title: พระภิกษุ
 lang: th
 description: ดัชนีชื่อบุคคล — พระภิกษุ — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'พระพุทธเจ้า', link: '/word-index/persons/buddha/' }
 next: { text: 'พระภิกษุณี', link: '/word-index/persons/bhikkhuni/' }
 searchKeywords:

@@ -58,10 +58,6 @@ export function part4DigestRewrites(): Record<string, string> {
       'part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/khuddaka-structure.md',
     '09-part-4-tipitaka-digest/abhidhamma-pitaka/abhidhamma-structure.md':
       'part-4-tipitaka-digest/abhidhamma-pitaka/abhidhamma-structure.md',
-    '09-part-4-tipitaka-digest/abhidhamma-pitaka/abhidhamma-explanation.md':
-      'part-4-tipitaka-digest/abhidhamma-pitaka/abhidhamma-explanation.md',
-    '09-part-4-tipitaka-digest/abhidhamma-pitaka/7-books-of-abhidhamma.md':
-      'part-4-tipitaka-digest/abhidhamma-pitaka/7-books-of-abhidhamma.md',
   }
   for (let v = 1; v <= 45; v++) {
     const pitaka = part4PitakaForVolume(v)
@@ -99,14 +95,14 @@ const SUTTA_NIKAYA_SIDEBAR: { text: string; from: number; to: number }[] = [
 export function part4DigestSidebar(): DefaultTheme.SidebarItem {
   const vinayaItems: DefaultTheme.SidebarItem[] = [
     {
-      text: 'แผนภูมิวินัยปิฎก',
+      text: 'ภาพรวมวินัยปิฎก',
       link: '/part-4-tipitaka-digest/vinaya-pitaka/vinaya-structure',
     },
     ...volumeItems(1, 8),
   ]
   const suttaItems: DefaultTheme.SidebarItem[] = [
     {
-      text: 'แผนภูมิสุตตันตปิฎก',
+      text: 'ภาพรวมสุตตันตปิฎก',
       link: '/part-4-tipitaka-digest/sutta-pitaka/suttanta-structure',
     },
     ...SUTTA_NIKAYA_SIDEBAR.map(({ text, from, to }) => {
@@ -181,16 +177,8 @@ export function part4DigestSidebar(): DefaultTheme.SidebarItem {
   ]
   const abhidhammaItems: DefaultTheme.SidebarItem[] = [
     {
-      text: 'แผนภูมิอภิธัมมปิฎก',
+      text: 'ภาพรวมอภิธัมมปิฎก',
       link: '/part-4-tipitaka-digest/abhidhamma-pitaka/abhidhamma-structure',
-    },
-    {
-      text: 'คำอธิบายอภิธรรมปิฎก',
-      link: '/part-4-tipitaka-digest/abhidhamma-pitaka/abhidhamma-explanation',
-    },
-    {
-      text: 'อภิธรรม ๗ คัมภีร์',
-      link: '/part-4-tipitaka-digest/abhidhamma-pitaka/7-books-of-abhidhamma',
     },
     ...volumeItems(34, 45),
   ]

@@ -2,7 +2,6 @@
 title: เทวดา
 lang: th
 description: ดัชนีชื่อบุคคล — เทวดา — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'อุบาสิกา', link: '/word-index/persons/upasika/' }
 next: { text: 'บุคคลในลัทธิอื่น', link: '/word-index/persons/other-sects/' }
 searchKeywords:

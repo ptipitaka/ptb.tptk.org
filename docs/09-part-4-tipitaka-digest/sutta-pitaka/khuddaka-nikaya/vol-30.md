@@ -2,7 +2,6 @@
 title: เล่ม ๓๐ จูฬนิทเทส
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๓๐ จูฬนิทเทส
-outline: [2, 6]
 prev: { text: 'เล่ม ๒๙ มหานิทเทส', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-29' }
 next: { text: 'เล่ม ๓๑ ปฏิสัมภิทามรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-31' }
 searchKeywords:

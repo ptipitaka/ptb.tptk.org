@@ -2,7 +2,6 @@
 title: ภาค ๔ ความย่อแห่งพระไตรปิฎก
 lang: th
 description: ความย่อพระไตรปิฎกฉบับสำหรับประชาชน — เรียงตามเล่ม ๑ ถึง ๔๕
-outline: [2, 6]
 pageClass: ptb-page-part4-index
 prev: { text: 'อภิธรรมปิฎก (อภิ.)', link: '/part-3-tipitaka-selected-passages/abhidhamma-pitaka/' }
 next: { text: 'แผนภูมิวินัยปิฎก', link: '/part-4-tipitaka-digest/vinaya-pitaka/vinaya-structure' }

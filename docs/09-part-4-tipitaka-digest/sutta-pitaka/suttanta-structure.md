@@ -2,7 +2,6 @@
 title: แผนภูมิสุตตันตปิฎก
 lang: th
 description: แผนภูมิสุตตันตปิฎก ๕ นิกาย — โครงคัมภีร์และเล่มพิมพ์ฉบับประชาชน
-outline: [2, 6]
 prev: { text: 'เล่ม ๘ ปริวาร', link: '/part-4-tipitaka-digest/vinaya-pitaka/vol-08' }
 next: { text: 'เล่ม ๙ สีลขันธวัคค์', link: '/part-4-tipitaka-digest/sutta-pitaka/digha-nikaya/vol-09' }
 searchKeywords:
@@ -16,7 +15,7 @@ searchKeywords:
   - ขุททกนิกาย
 ---
 
-### แผนภูมิสุตตันตปิฎก {style="display:none"}
+## แผนภูมิสุตตันตปิฎก {style="display:none"}
 
 <div class="ptb-svg-wrap">
   <object

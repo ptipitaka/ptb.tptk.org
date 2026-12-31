@@ -3,65 +3,16 @@
  * SVG wraps ใช้ .ptb-svg-wrap base จาก global custom.css
  */
 
-/* ตารางเล่มคัมภีร์วินัย — ไม่มีเส้น ไม่มีพื้นหลังทึบ */
-.vp-doc .ptb-part4-vinaya-vols-table {
-  width: fit-content;
-  max-width: min(42rem, 100%);
-  margin: 0.75rem 4rem 1rem;
-  border: none;
-  border-collapse: collapse;
-  background: transparent;
-  box-shadow: none;
-}
-
-.vp-doc .ptb-part4-vinaya-vols-table td,
-.vp-doc .ptb-part4-vinaya-vols-table th {
-  border: none;
-  border-top: none;
-  border-bottom: none;
-  background: transparent;
-  padding: 0.35rem 0.75rem 0.35rem 0;
-  vertical-align: top;
-  box-shadow: none;
-}
-
-.vp-doc .ptb-part4-vinaya-vols-table tr {
-  background: transparent;
-  border: none;
-  border-top: none;
-  border-bottom: none;
-  box-shadow: none;
-}
-
-.vp-doc .ptb-part4-vinaya-vols-table tbody {
-  border: none;
-}
-
-.vp-doc .ptb-part4-vinaya-vols-table tbody tr:nth-child(2n) {
-  background: transparent;
-}
-
-/* สรุปศีลของนางภิกษุณี — ตารางตามฉบับพิมพ์ */
+/* สรุปศีลของนางภิกษุณี — คงการจัดแนวตามฉบับพิมพ์ ให้ขนาดตัวอักษร ระยะ และเส้นขอบตามกติกาทั้งไซต์ */
 .vp-doc .ptb-part4-bhikkhuni-sila-summary-table {
-  display: table;
   table-layout: fixed;
   width: 100%;
   max-width: min(100%, 40rem);
-  margin: 0.75rem auto 1.25rem;
-  border-collapse: collapse;
-  border: 1px solid var(--vp-c-divider, rgba(60, 60, 60, 0.29));
-  font-size: inherit;
-  line-height: 1.45;
   overflow-x: visible;
 }
 
 .vp-doc .ptb-part4-bhikkhuni-sila-summary-table th,
 .vp-doc .ptb-part4-bhikkhuni-sila-summary-table td {
-  border: 1px solid var(--vp-c-divider, rgba(60, 60, 60, 0.29));
-  padding: 0.4rem 0.65rem;
-  vertical-align: middle;
-  background: transparent;
-  box-shadow: none;
   overflow-wrap: break-word;
 }
 
@@ -80,7 +31,7 @@
 }
 
 .vp-doc .ptb-part4-bhikkhuni-sila-summary-table__total td {
-  border-top: 3px double var(--vp-c-divider, rgba(60, 60, 60, 0.29));
+  border-top: 3px double var(--vp-c-divider);
   font-weight: 600;
 }
 

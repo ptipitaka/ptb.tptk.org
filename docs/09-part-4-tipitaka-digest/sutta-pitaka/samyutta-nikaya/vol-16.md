@@ -2,7 +2,6 @@
 title: เล่ม ๑๖ นิทานวรรค
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๑๖ สังยุตตนิกาย นิทานวรรค
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๕ สคาถวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-15' }
 next: { text: 'เล่ม ๑๗ ขันธวารวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-17' }
 searchKeywords:

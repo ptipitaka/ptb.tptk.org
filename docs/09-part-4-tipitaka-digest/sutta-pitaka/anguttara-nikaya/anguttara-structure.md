@@ -2,7 +2,6 @@
 title: แผนภูมิอังคุตตรนิกาย
 lang: th
 description: แผนภูมิอังคุตตรนิกาย — สิบเอ็ดนิบาต และเล่มพิมพ์ฉบับประชาชน
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๙ มหาวารวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-19' }
 next: { text: 'เล่ม ๒๐ เอก - ติกนิบาต', link: '/part-4-tipitaka-digest/sutta-pitaka/anguttara-nikaya/vol-20' }
 searchKeywords:

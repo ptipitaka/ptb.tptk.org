@@ -2,7 +2,6 @@
 title: พระไตรปิฎกคืออะไร
 lang: th
 description: ความหมายของพระไตรปิฎก สามปิฎก ความเป็นมา และบทบาทของพระสาวกสำคัญ — จากพระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 5]
 pageClass: ptb-page-part-1
 prev: { text: 'อักษรย่อชื่อคัมภีร์', link: '/abbreviations/' }
 next: { text: 'การสังคายนา', link: '/part-1-knowledge-of-the-tipitaka/buddhist-councils/' }

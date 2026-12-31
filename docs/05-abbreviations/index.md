@@ -2,7 +2,6 @@
 title: อักษรย่อชื่อคัมภีร์
 lang: th
 description: อักษรย่อชื่อคัมภีร์ — บาลีพระไตรปิฎก อรรถกถา และอักษรย่ออื่น ๆ (จากพระไตรปิฎกฉบับสำหรับประชาชน)
-outline: [2, 4]
 pageClass: ptb-page-abbreviations
 
 searchKeywords:

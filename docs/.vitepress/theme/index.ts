@@ -1,6 +1,5 @@
 import DefaultTheme from 'vitepress/theme'
 import './custom.css'
-import '../../05-abbreviations/custom.css'
 import Layout from './Layout.vue'
 import ImageLightbox from './components/ImageLightbox.vue'
 import PtbFootnote from './components/PtbFootnote.vue'
@@ -20,6 +19,8 @@ const PAGE_CUSTOM_CSS: Record<string, () => Promise<unknown>> = {
   'tipitaka-structure': () => import('../../04-tipitaka-structure/custom.css'),
   'abbreviations': () => import('../../05-abbreviations/custom.css'),
   '05-abbreviations': () => import('../../05-abbreviations/custom.css'),
+  'working-committee': () => import('../../13-working-committee/custom.css'),
+  '13-working-committee': () => import('../../13-working-committee/custom.css'),
 }
 
 /** โหลด CSS เฉพาะ path ย่อย (เพิ่ม entry เมื่อมี custom.css ในโฟลเดอร์ย่อย) */

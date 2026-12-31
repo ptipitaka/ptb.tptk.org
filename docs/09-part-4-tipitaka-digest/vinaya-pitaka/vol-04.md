@@ -2,7 +2,6 @@
 title: เล่ม ๔ มหาวัคค์ ภาค ๑
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๔ มหาวัคค์ ภาค ๑
-outline: [2, 6]
 prev: { text: 'เล่ม ๓ ภิกขุนีวิภังค์', link: '/part-4-tipitaka-digest/vinaya-pitaka/vol-03' }
 next: { text: 'เล่ม ๕ มหาวัคค์ ภาค ๒', link: '/part-4-tipitaka-digest/vinaya-pitaka/vol-05' }
 searchKeywords:

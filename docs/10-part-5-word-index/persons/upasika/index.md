@@ -2,7 +2,6 @@
 title: อุบาสิกา
 lang: th
 description: ดัชนีชื่อบุคคล — อุบาสิกา — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'อุบาสก', link: '/word-index/persons/upasaka/' }
 next: { text: 'เทวดา', link: '/word-index/persons/devas/' }
 searchKeywords:

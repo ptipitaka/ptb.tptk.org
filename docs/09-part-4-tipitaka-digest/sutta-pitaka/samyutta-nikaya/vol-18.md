@@ -2,7 +2,6 @@
 title: เล่ม ๑๘ สฬายตนวรรค
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๑๘ สังยุตตนิกาย สฬายตนวรรค
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๗ ขันธวารวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-17' }
 next: { text: 'เล่ม ๑๙ มหาวารวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-19' }
 searchKeywords:

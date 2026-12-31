@@ -2,7 +2,6 @@
 title: เล่ม ๒๘ ชาดก ภาค ๒
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๒๘ ชาดก ภาค ๒
-outline: [2, 6]
 prev: { text: 'เล่ม ๒๗ ชาดก ภาค ๑', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-27' }
 next: { text: 'เล่ม ๒๙ มหานิทเทส', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-29' }
 searchKeywords:

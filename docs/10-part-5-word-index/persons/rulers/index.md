@@ -2,7 +2,6 @@
 title: พระราชา
 lang: th
 description: ดัชนีชื่อบุคคล — พระราชา — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'พระภิกษุณี', link: '/word-index/persons/bhikkhuni/' }
 next: { text: 'มหาอำมาตย์', link: '/word-index/persons/maha-amatya/' }
 searchKeywords:

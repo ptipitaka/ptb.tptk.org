@@ -2,7 +2,6 @@
 title: เล่ม ๒๙ มหานิทเทส
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๒๙ มหานิทเทส
-outline: [2, 6]
 prev: { text: 'เล่ม ๒๘ ชาดก ภาค ๒', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-28' }
 next: { text: 'เล่ม ๓๐ จูฬนิทเทส', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-30' }
 searchKeywords:

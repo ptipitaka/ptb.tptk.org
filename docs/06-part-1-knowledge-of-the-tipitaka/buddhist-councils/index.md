@@ -2,7 +2,6 @@
 title: การสังคายนา
 lang: th
 description: สังคายนาและความเป็นมาของพระไตรปิฎก การนับครั้ง ลังกา พม่า ไทย มหายาน ลำดับอาจารย์ และการชำระจารึกพิมพ์ในประเทศไทย
-outline: [2, 5]
 pageClass: ptb-page-part-1
 prev: { text: 'พระไตรปิฎกคืออะไร', link: '/part-1-knowledge-of-the-tipitaka/what-is-the-tipitaka/' }
 next: { text: 'การจัดหมวดหมู่ของแต่ละปิฎก', link: '/part-1-knowledge-of-the-tipitaka/structure-of-each-pitaka/' }

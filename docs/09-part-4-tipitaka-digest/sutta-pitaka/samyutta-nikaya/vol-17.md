@@ -2,7 +2,6 @@
 title: เล่ม ๑๗ ขันธวารวรรค
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๑๗ สังยุตตนิกาย ขันธวารวรรค
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๖ นิทานวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-16' }
 next: { text: 'เล่ม ๑๘ สฬายตนวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-18' }
 searchKeywords:

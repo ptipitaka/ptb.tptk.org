@@ -7,25 +7,70 @@
   --ptb-paragraph-first-indent: calc(2 * var(--ptb-paragraph-indent));
   --ptb-list-item-indent-per-level: clamp(2.2em, 1.55em + 1.2vw, calc(1.5 * var(--ptb-paragraph-first-indent)));
   --ptb-list-marker-gap: 0.65em;
-  --ptb-paragraph-v-margin: calc(16px * 0.1);
+  --ptb-paragraph-v-margin: 0.55em;
 
-  --ptb-font-xs: 0.8125rem;
-  --ptb-font-sm: 0.9375rem;
-  --ptb-font-base: 1rem;
-  --ptb-font-lg: 1.125rem;
-  --ptb-font-xl: 1.25rem;
-  --ptb-font-heading-l2: 1.375rem;
-  --ptb-font-2xl: 1.5rem;
+  --ptb-font-xs: 0.875rem;
+  --ptb-font-sm: 1rem;
+  --ptb-font-base: 1.125rem;
+  --ptb-font-lg: 1.25rem;
+  --ptb-font-xl: 1.375rem;
+  --ptb-font-heading-l2: 1.5rem;
+  --ptb-font-2xl: 1.75rem;
+  --ptb-font-thai: var(--vp-font-family-base);
+
+  /* โทนกระดาษอุ่น สว่างขึ้นประมาณ 10% จากชุดก่อน */
+  --vp-c-bg: #f7f2e9;
+  --vp-c-bg-alt: #f1e8da;
+  --vp-c-bg-elv: #fbf8f2;
+  --vp-c-bg-soft: #f1e8da;
+  --vp-c-text-1: #413e3a;
+  --vp-c-text-2: #6a645d;
+  --vp-c-text-3: #878077;
+  --vp-c-brand-1: #965040;
+  --vp-c-brand-2: #ac5d4a;
+  --vp-c-brand-3: #7c4538;
+  --vp-c-brand-soft: rgba(150, 80, 64, 0.12);
+  --vp-c-divider: #e3d9ca;
+  --vp-c-border: #d0c2af;
+  --vp-c-gutter: #e3d9ca;
+  --vp-nav-bg-color: #f7f2e9;
+  --vp-sidebar-bg-color: #f4eee2;
+  --vp-local-nav-bg-color: #f7f2e9;
+}
+
+.dark {
+  --ptb-font-thai: var(--vp-font-family-base);
+  --vp-c-bg: #2a2622;
+  --vp-c-bg-alt: #24201c;
+  --vp-c-bg-elv: #322d28;
+  --vp-c-bg-soft: #322d28;
+  --vp-c-text-1: #efe8dc;
+  --vp-c-text-2: #c9bfb0;
+  --vp-c-text-3: #9a9084;
+  --vp-c-brand-1: #e0a090;
+  --vp-c-brand-2: #ebb5a6;
+  --vp-c-brand-3: #c98474;
+  --vp-c-brand-soft: rgba(224, 160, 144, 0.16);
+  --vp-c-divider: #3d3832;
+  --vp-c-border: #524b43;
+  --vp-c-gutter: #1f1c19;
+  --vp-nav-bg-color: #2a2622;
+  --vp-sidebar-bg-color: #24201c;
+  --vp-local-nav-bg-color: #2a2622;
 }
 
 body,
 .vp-doc {
   font-family: var(--vp-font-family-base);
+  font-size: var(--ptb-font-base);
+  color: var(--vp-c-text-1);
+  background-color: var(--vp-c-bg);
 }
 
 .vp-doc p,
 .vp-doc li {
-  line-height: 1.75;
+  line-height: 1.85;
+  letter-spacing: normal;
   overflow-wrap: anywhere;
 }
 
@@ -93,7 +138,7 @@ body,
 
 .vp-doc h2.ptb-h-block,
 .vp-doc .ptb-dh2 {
-  font-size: var(--ptb-font-heading-l2); /* 22px */
+  font-size: var(--ptb-font-heading-l2); /* 24px */
   font-weight: 700;
   font-style: normal;
   line-height: 1.45;
@@ -102,8 +147,8 @@ body,
 
 .vp-doc h3.ptb-h-block,
 .vp-doc .ptb-dh3 {
-  font-size: var(--ptb-font-heading-l2); /* 22px */
-  font-weight: 500;
+  font-size: var(--ptb-font-xl); /* 22px */
+  font-weight: 600;
   font-style: normal;
   line-height: 1.45;
   letter-spacing: normal;
@@ -111,26 +156,53 @@ body,
 
 .vp-doc h4.ptb-h-block,
 .vp-doc .ptb-dh4 {
-  font-size: var(--ptb-font-xl); /* 20px */
-  font-weight: 500;
+  font-size: var(--ptb-font-lg); /* 20px */
+  font-weight: 600;
   font-style: normal;
   line-height: 1.5;
 }
 
 .vp-doc h5.ptb-h-block,
 .vp-doc .ptb-dh5 {
-  font-size: var(--ptb-font-xl); /* 20px */
-  font-weight: 400;
+  font-size: var(--ptb-font-base); /* 18px */
+  font-weight: 600;
   font-style: normal;
   line-height: 1.55;
 }
 
 .vp-doc h6.ptb-h-block,
 .vp-doc .ptb-dh6 {
-  font-size: var(--ptb-font-lg); /* 18px */
-  font-weight: 400;
+  font-size: var(--ptb-font-sm); /* 16px */
+  font-weight: 500;
   font-style: normal;
   line-height: 1.55;
+}
+
+/*
+ * .H7 — หัวข้อในเนื้อหาที่ลึกกว่า H4 เมื่อใช้ div แทนแท็กหัวข้อ
+ * รับสเกลหัวข้อลึกสุดเดิมของ H6 ต่อจาก H4
+ */
+.vp-doc .H7 {
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1.1rem;
+  margin-bottom: 0.55rem;
+  text-align: center;
+  text-indent: 0;
+  font-size: var(--ptb-font-sm); /* 16px */
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.55;
+  letter-spacing: normal;
+  color: var(--vp-c-text-1);
+  border-top: none;
+  padding-top: 0;
+}
+
+.vp-doc h4.ptb-h-block + .H7,
+.vp-doc .H7 + .H7 {
+  margin-top: 0.85rem;
 }
 
 /*
@@ -150,47 +222,51 @@ body,
 }
 
 .vp-doc h1.ptb-h-block {
-  margin-top: 1in;
-  margin-bottom: 0.5in;
+  margin-top: 2.25rem;
+  margin-bottom: 1.15rem;
 }
 
 .vp-doc h2.ptb-h-block {
-  margin-top: 0.8in;
-  margin-bottom: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 0.95rem;
 }
 
 /* margin-top / margin-bottom ลดหลั่น — ระดับลึกชิดกว่าแต่ไม่เท่ากันทุกขั้น */
 .vp-doc h3.ptb-h-block {
-  margin-top: 2.85rem;
-  margin-bottom: 1.05rem;
-}
-
-.vp-doc h4.ptb-h-block {
-  margin-top: 2.05rem;
-  margin-bottom: 0.95rem;
-}
-
-.vp-doc h5.ptb-h-block {
-  margin-top: 1.55rem;
+  margin-top: 1.75rem;
   margin-bottom: 0.85rem;
 }
 
-.vp-doc h6.ptb-h-block {
-  margin-top: 1.2rem;
+.vp-doc h4.ptb-h-block {
+  margin-top: 1.45rem;
   margin-bottom: 0.75rem;
 }
 
-/* หัวข้อย่อยต่อเนื่อง — ระยะบนน้อยกว่า “เริ่มหมวดใหม่” แต่ยังแยกชั้น h3>h4>h5>h6 */
+.vp-doc h5.ptb-h-block {
+  margin-top: 1.25rem;
+  margin-bottom: 0.65rem;
+}
+
+.vp-doc h6.ptb-h-block {
+  margin-top: 1.1rem;
+  margin-bottom: 0.55rem;
+}
+
+/* หัวข้อย่อยต่อเนื่อง — ระยะบนน้อยกว่า “เริ่มหมวดใหม่” แต่ยังแยกชั้น h2>h3>h4>h5>h6 */
+.vp-doc h2.ptb-h-block + h3.ptb-h-block {
+  margin-top: 1.15rem;
+}
+
 .vp-doc h3.ptb-h-block + h4.ptb-h-block {
-  margin-top: 1.35rem;
+  margin-top: 1.05rem;
 }
 
 .vp-doc h4.ptb-h-block + h5.ptb-h-block {
-  margin-top: 1.1rem;
+  margin-top: 0.95rem;
 }
 
 .vp-doc h5.ptb-h-block + h6.ptb-h-block {
-  margin-top: 0.95rem;
+  margin-top: 0.85rem;
 }
 
 /* คำบรรยายใต้หัวข้อ แล้วตามด้วยหัวข้อย่อยถัดไป — เว้นให้พออ่าน */
@@ -280,14 +356,20 @@ body,
   line-height: 1.5;
 }
 
-/* h5 (20px) → base */
+/* h5 (18px) → sm */
 .vp-doc h5.ptb-h-block + p.ptb-subtitle {
-  font-size: var(--ptb-font-base);
+  font-size: var(--ptb-font-sm);
   line-height: 1.55;
 }
 
-/* h6 (18px) → sm */
+/* h6 (16px) → sm */
 .vp-doc h6.ptb-h-block + p.ptb-subtitle {
+  font-size: var(--ptb-font-sm);
+  line-height: 1.55;
+}
+
+/* H7 ใช้สเกลเดียวกับ H6 เดิม */
+.vp-doc .H7 + p.ptb-subtitle {
   font-size: var(--ptb-font-sm);
   line-height: 1.55;
 }
@@ -488,6 +570,14 @@ body,
   text-align: justify;
   text-justify: inter-character;
   text-indent: 0;
+}
+
+/* รายชื่อบุคคล — ชิดซ้าย ไม่เยื้องแบบย่อหน้าเนื้อหา */
+.ptb-name-line {
+  text-align: left;
+  text-justify: auto;
+  text-indent: 0;
+  overflow-wrap: normal;
 }
 
 /* รายการแบบเลขไทย (ไม่ใช้ ul/li) — ระยะห่างเท่ากับ PtbParagraph */
@@ -791,13 +881,13 @@ body,
 
 /* Generic footnote block: reduced-size text across nested content */
 .vp-doc .ptb-footnote {
-  --ptb-footnote-size: calc(var(--ptb-font-base) * 0.6);
-  margin: 0.45rem 0 0.3rem;
-  padding-top: 0.5rem;
+  --ptb-footnote-size: calc(var(--ptb-font-base) * 0.875);
+  margin: 0.7rem 0 0.45rem;
+  padding-top: 0.65rem;
   border-top: 1px solid var(--vp-c-divider);
   color: var(--vp-c-text-2);
   font-size: var(--ptb-footnote-size);
-  line-height: 1.2;
+  line-height: 1.65;
 }
 
 .vp-doc .ptb-footnote,
@@ -809,7 +899,7 @@ body,
 .vp-doc .ptb-footnote em,
 .vp-doc .ptb-footnote span {
   font-size: var(--ptb-footnote-size);
-  line-height: 1.2;
+  line-height: 1.65;
 }
 
 /* Keep spacing between sibling div blocks readable */
@@ -829,8 +919,8 @@ body,
 
 /* Tight spacing between items within the same list */
 .vp-doc .ptb-footnote li {
-  margin: 0.04em 0;
-  line-height: 1.15;
+  margin: 0.12em 0;
+  line-height: 1.6;
 }
 
 .vp-doc .ptb-footnote sup {
@@ -1113,4 +1203,131 @@ body,
   .vp-doc .ptb-vol-list .ptb-list-item__marker {
     margin-bottom: 0.05em;
   }
+}
+
+/* อ่านแบบหนังสือ — หัวข้อเป็นบท แถบข้างและปุ่มเบาลง */
+.vp-doc :is(h1, h2, h3, h4, h5, h6) {
+  letter-spacing: normal;
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc h2 {
+  border-top: none;
+  padding-top: 0;
+}
+
+.vp-doc .header-anchor {
+  opacity: 0;
+}
+
+.vp-doc :is(h1, h2, h3, h4, h5, h6):hover .header-anchor,
+.vp-doc .header-anchor:focus {
+  opacity: 0.4;
+}
+
+.VPDoc.has-aside .content-container,
+.VPDoc .content-container {
+  max-width: 40rem !important;
+}
+
+/* แถบในหน้านี้ — ภาพรวมกับขยายความตัวหนา และหัวข้อใต้ขยายความอยู่แนวเดียวกับ H2 */
+.VPDocOutlineItem .outline-link.ptb-outline-lead,
+.VPLocalNavOutlineDropdown .outline-link.ptb-outline-lead {
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.VPDocOutlineItem.nested.ptb-outline-flat,
+.VPLocalNavOutlineDropdown .VPDocOutlineItem.nested.ptb-outline-flat {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.VPSidebar {
+  background-color: var(--vp-sidebar-bg-color);
+}
+
+.VPSidebarItem .text {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.45;
+  padding: 0.45rem 0;
+}
+
+.VPSidebarItem.level-0 .text {
+  font-weight: 600;
+}
+
+.VPSidebarItem .item {
+  min-height: 2.5rem;
+}
+
+.DocSearch-Button {
+  min-height: 2.5rem;
+  background-color: transparent;
+  border: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+}
+
+.DocSearch-Button:hover {
+  background-color: var(--vp-c-bg-soft);
+  border-color: var(--vp-c-border);
+}
+
+.DocSearch-Button .DocSearch-Button-Keys {
+  display: none;
+}
+
+.pager-link {
+  background-color: transparent;
+  border-color: var(--vp-c-divider);
+}
+
+.pager-link:hover {
+  border-color: var(--vp-c-brand-1);
+}
+
+/* ตารางมาตรฐานทั้งไซต์ — ขนาดตัวอักษร ระยะ หัวตาราง จัดแนว และเส้นขอบชุดเดียวกัน */
+.vp-doc table {
+  display: table;
+  width: 100%;
+  max-width: 40rem;
+  margin: 1rem auto 1.25rem;
+  border-collapse: collapse;
+  border: 1px solid var(--vp-c-divider);
+  font-size: var(--ptb-font-base);
+  line-height: 1.5;
+  overflow-x: auto;
+}
+
+.vp-doc table th,
+.vp-doc table td {
+  border: 1px solid var(--vp-c-divider);
+  padding: 0.55rem 0.75rem;
+  font-size: var(--ptb-font-base);
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: normal;
+  text-align: left;
+  vertical-align: middle;
+  color: var(--vp-c-text-1);
+  background-color: transparent;
+}
+
+.vp-doc table th {
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+  background-color: var(--vp-c-bg-alt);
+}
+
+.vp-doc table tr,
+.vp-doc table tr:nth-child(2n) {
+  background-color: transparent;
+  border-top: none;
+}
+
+.vp-doc table td strong,
+.vp-doc table th strong {
+  font-size: inherit;
+  font-weight: 600;
 }

@@ -2,7 +2,6 @@
 title: เล่ม ๑๙ มหาวารวรรค
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๑๙ สังยุตตนิกาย มหาวารวรรค
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๘ สฬายตนวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-18' }
 next: { text: 'เล่ม ๒๐ เอก - ติกนิบาต', link: '/part-4-tipitaka-digest/sutta-pitaka/anguttara-nikaya/vol-20' }
 searchKeywords:

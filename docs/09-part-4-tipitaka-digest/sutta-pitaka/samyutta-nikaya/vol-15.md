@@ -2,7 +2,6 @@
 title: เล่ม ๑๕ สคาถวรรค
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๑๕ สังยุตตนิกาย สคาถวรรค
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๔ อุปริปัณณาสก์', link: '/part-4-tipitaka-digest/sutta-pitaka/majjhima-nikaya/vol-14' }
 next: { text: 'เล่ม ๑๖ นิทานวรรค', link: '/part-4-tipitaka-digest/sutta-pitaka/samyutta-nikaya/vol-16' }
 searchKeywords:

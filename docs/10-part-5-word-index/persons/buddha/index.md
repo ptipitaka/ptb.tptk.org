@@ -2,7 +2,6 @@
 title: พระพุทธเจ้า
 lang: th
 description: ดัชนีชื่อบุคคล — พระพุทธเจ้า — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'ชื่อบุคคล', link: '/word-index/persons/' }
 next: { text: 'พระภิกษุ', link: '/word-index/persons/bhikkhu/' }
 searchKeywords:

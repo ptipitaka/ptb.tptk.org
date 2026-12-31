@@ -2,7 +2,6 @@
 title: แผนภูมิมัชฌิมนิกาย
 lang: th
 description: แผนภูมิมัชฌิมนิกาย — ๓ ปัณณาสก์ ๑๕๒ พระสูตร และเล่มพิมพ์ฉบับประชาชน
-outline: [2, 6]
 prev: { text: 'เล่ม ๑๑ ปาฏิกวัคค์', link: '/part-4-tipitaka-digest/sutta-pitaka/digha-nikaya/vol-11' }
 next: { text: 'เล่ม ๑๒ มูลปัณณาสก์', link: '/part-4-tipitaka-digest/sutta-pitaka/majjhima-nikaya/vol-12' }
 searchKeywords:

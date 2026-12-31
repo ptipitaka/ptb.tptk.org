@@ -2,7 +2,6 @@
 title: เล่ม ๘ ปริวาร
 lang: th
 description: ความย่อแห่งพระไตรปิฎก — เล่ม ๘ ปริวาร
-outline: [2, 6]
 prev: { text: 'เล่ม ๗ จุลลวัคค์ ภาค ๒', link: '/part-4-tipitaka-digest/vinaya-pitaka/vol-07' }
 next: { text: 'แผนภูมิสุตตันตปิฎก', link: '/part-4-tipitaka-digest/sutta-pitaka/suttanta-structure' }
 searchKeywords:

@@ -2,7 +2,7 @@
 title: คณะทำงาน
 lang: th
 description: คณะทำงานจัดทำพระไตรปิฎก ฉบับสำหรับประชาชน — จากปกหลังฉบับพิมพ์
-outline: [2, 6]
+pageClass: ptb-page-working-committee
 prev: { text: 'ประวัติสังเขป อาจารย์สุชีพ', link: '/biography-sujib-punyanubhab/' }
 next: { text: 'มูลนิธิพระไตรปิฎกเพื่อประชาชน', link: '/peoples-tipitaka-foundation/' }
 searchKeywords:
@@ -21,78 +21,67 @@ searchKeywords:
 
 ### ที่ปรึกษา {#tW2xEctXtj .ptb-h-block}
 
-<PtbParagraph>พระมหาพจน์ สุวโจ ดร.</PtbParagraph>
-
-<PtbParagraph>พระไพศาล วิสาโล</PtbParagraph>
-
-<PtbParagraph>ดนูนาถ สุวรรณานนท์</PtbParagraph>
+<PtbList indentLevel="0" topGap="0.2em" bottomGap="0.4em">
+<PtbListItem><span class="ptb-committee-name">พระมหาพจน์ สุวโจ ดร.</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พระไพศาล วิสาโล</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">ดนูนาถ สุวรรณานนท์</span></PtbListItem>
+</PtbList>
 
 ### บรรณาธิการ {#t7FLjouWW3 .ptb-h-block}
 
-<PtbParagraph>รศ.สุเชาวน์ พลอยชุม</PtbParagraph>
-
-<PtbParagraph>สุชิน ทองหยวก</PtbParagraph>
-
-<PtbParagraph>ประเสริฐ เลิศอัศวลักษณ์</PtbParagraph>
+<PtbList indentLevel="0" topGap="0.2em" bottomGap="0.4em">
+<PtbListItem><span class="ptb-committee-name">รศ.สุเชาวน์ พลอยชุม</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">สุชิน ทองหยวก</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">ประเสริฐ เลิศอัศวลักษณ์</span></PtbListItem>
+</PtbList>
 
 ### กองบรรณาธิการ {#1emjaugO7L .ptb-h-block}
 
-<PtbParagraph>พระวินย์ สิริวฑฺฒโน  วัดระฆังโฆสิตาราม กรุงเทพมหานคร</PtbParagraph>
-
-<PtbParagraph>ทิพย์ เพ็ญธิสาร  มูลนิธิมหามกุฏราชวิทยาลัย ในพระบรมราชูปถัมภ์</PtbParagraph>
-
-<PtbParagraph>สุชิน ทองหยวก  มูลนิธิมหามกุฏราชวิทยาลัย ในพระบรมราชูปถัมภ์</PtbParagraph>
-
-<PtbParagraph>สันติสุข โสภณสิริ  มูลนิธิพระไตรปิฎกเพื่อประชาชน</PtbParagraph>
-
-<PtbParagraph>ธวัชชัย โตสิตระกูล  มูลนิธิพระไตรปิฎกเพื่อประชาชน</PtbParagraph>
-
-<PtbParagraph>พรทิพย์ ฝนหว่านไฟ  มูลนิธิพระไตรปิฎกเพื่อประชาชน</PtbParagraph>
-
-<PtbParagraph>กันยนาถ สวัสดี  มูลนิธิพระไตรปิฎกเพื่อประชาชน</PtbParagraph>
+<PtbList indentLevel="0" topGap="0.2em" bottomGap="0.4em">
+<PtbListItem><span class="ptb-committee-name">พระวินย์ สิริวฑฺฒโน</span> <span class="ptb-committee-role">วัดระฆังโฆสิตาราม กรุงเทพมหานคร</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">ทิพย์ เพ็ญธิสาร</span> <span class="ptb-committee-role">มูลนิธิมหามกุฏราชวิทยาลัย ในพระบรมราชูปถัมภ์</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">สุชิน ทองหยวก</span> <span class="ptb-committee-role">มูลนิธิมหามกุฏราชวิทยาลัย ในพระบรมราชูปถัมภ์</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">สันติสุข โสภณสิริ</span> <span class="ptb-committee-role">มูลนิธิพระไตรปิฎกเพื่อประชาชน</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">ธวัชชัย โตสิตระกูล</span> <span class="ptb-committee-role">มูลนิธิพระไตรปิฎกเพื่อประชาชน</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พรทิพย์ ฝนหว่านไฟ</span> <span class="ptb-committee-role">มูลนิธิพระไตรปิฎกเพื่อประชาชน</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">กันยนาถ สวัสดี</span> <span class="ptb-committee-role">มูลนิธิพระไตรปิฎกเพื่อประชาชน</span></PtbListItem>
+</PtbList>
 
 ### คณะทำงานพิสูจน์อักษร {#LWOGseM2s4 .ptb-h-block}
 
-<PtbParagraph>พระครูศรีสังวราภิรม  วัดระฆังโฆสิตาราม กรุงเทพมหานคร</PtbParagraph>
-
-<PtbParagraph>พระดุษฎี เมธํกุโร  วัดทุ่งไผ่ จ.ชุมพร</PtbParagraph>
-
-<PtbParagraph>พระมหาพงศ์นรินทร์ ฐิตวํโส  วัดสุทัศน์เทพวราราม กรุงเทพฯ</PtbParagraph>
-
-<PtbParagraph>พระมหาวิชัย ยติชโย ดร.  วัดนาค จังหวัดเพชรบุรี</PtbParagraph>
-
-<PtbParagraph>พันเอกวิสิทธิ์ วิไลวงศ์  ผ.อ. กองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</PtbParagraph>
-
-<PtbParagraph>พันเอกเกรียงไกร เทพนิมิตร  ผ.อ. กองอนุศาสนาจารย์ กรมเสมียนตรา</PtbParagraph>
-
-<PtbParagraph>พันเอกเสน่ห์ เขียวมณี  ที่ปรึกษากองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</PtbParagraph>
-
-<PtbParagraph>พันเอกสุรินทร์ อ้วนศรี  รองที่ปรึกษากองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</PtbParagraph>
-
-<PtbParagraph>พันเอกอัครินทร์ กำใจบุญ  หน.ผ.อบรม กองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</PtbParagraph>
-
-<PtbParagraph>พันโทบวรวิทย์ ไชยศิลป์  หน.ผ.วิชาการและการศึกษา กองอนุศาสนาจารย์ ยส.ทบ.</PtbParagraph>
-
-<PtbParagraph>พรรณทอง หุโลประการกุล</PtbParagraph>
-
-<PtbParagraph>ดาวนภา ธรรมณุวัตต์</PtbParagraph>
+<PtbList indentLevel="0" topGap="0.2em" bottomGap="0.4em">
+<PtbListItem><span class="ptb-committee-name">พระครูศรีสังวราภิรม</span> <span class="ptb-committee-role">วัดระฆังโฆสิตาราม กรุงเทพมหานคร</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พระดุษฎี เมธํกุโร</span> <span class="ptb-committee-role">วัดทุ่งไผ่ จ.ชุมพร</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พระมหาพงศ์นรินทร์ ฐิตวํโส</span> <span class="ptb-committee-role">วัดสุทัศน์เทพวราราม กรุงเทพฯ</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พระมหาวิชัย ยติชโย ดร.</span> <span class="ptb-committee-role">วัดนาค จังหวัดเพชรบุรี</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พันเอกวิสิทธิ์ วิไลวงศ์</span> <span class="ptb-committee-role">ผ.อ. กองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พันเอกเกรียงไกร เทพนิมิตร</span> <span class="ptb-committee-role">ผ.อ. กองอนุศาสนาจารย์ กรมเสมียนตรา</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พันเอกเสน่ห์ เขียวมณี</span> <span class="ptb-committee-role">ที่ปรึกษากองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พันเอกสุรินทร์ อ้วนศรี</span> <span class="ptb-committee-role">รองที่ปรึกษากองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พันเอกอัครินทร์ กำใจบุญ</span> <span class="ptb-committee-role">หน.ผ.อบรม กองอนุศาสนาจารย์ กรมยุทธศึกษาทหารบก</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พันโทบวรวิทย์ ไชยศิลป์</span> <span class="ptb-committee-role">หน.ผ.วิชาการและการศึกษา กองอนุศาสนาจารย์ ยส.ทบ.</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พรรณทอง หุโลประการกุล</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">ดาวนภา ธรรมณุวัตต์</span></PtbListItem>
+</PtbList>
 
 ### ฝ่ายประสานงานต่างประเทศ {#94jGM4ZPtj .ptb-h-block}
 
-<PtbParagraph>HUANG XUEJUN</PtbParagraph>
+<PtbList indentLevel="0" topGap="0.2em" bottomGap="0.4em">
+<PtbListItem><span class="ptb-committee-name">HUANG XUEJUN</span></PtbListItem>
+</PtbList>
 
 ### ผู้สนับสนุนการพิมพ์ {#F12XsrIPxA .ptb-h-block}
 
-<PtbParagraph>วีระชัย เอื้อสถาพรชัย</PtbParagraph>
-
-<PtbParagraph>เนาวรัตน์ สันตศิริ</PtbParagraph>
+<PtbList indentLevel="0" topGap="0.2em" bottomGap="0.4em">
+<PtbListItem><span class="ptb-committee-name">วีระชัย เอื้อสถาพรชัย</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">เนาวรัตน์ สันตศิริ</span></PtbListItem>
+</PtbList>
 
 ### ข้อมูลการพิมพ์ (ฉบับต้นฉบับอ้างอิง) {#NcxxCPPMVv .ptb-h-block}
 
-<PtbParagraph>ISBN 978-616-93047-0-8</PtbParagraph>
-
-<PtbParagraph>พิมพ์ครั้งที่ ๔  ธันวาคม ๒๕๖๘</PtbParagraph>
-
-<PtbParagraph>จำนวน ๔,๐๐๐ เล่ม</PtbParagraph>
-
-<PtbParagraph>PRINTED IN CHINA</PtbParagraph>
+<PtbList indentLevel="0" topGap="0.2em" bottomGap="0.4em">
+<PtbListItem><span class="ptb-committee-name">ISBN 978-616-93047-0-8</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">พิมพ์ครั้งที่ ๔ ธันวาคม ๒๕๖๘</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">จำนวน ๔,๐๐๐ เล่ม</span></PtbListItem>
+<PtbListItem><span class="ptb-committee-name">PRINTED IN CHINA</span></PtbListItem>
+</PtbList>

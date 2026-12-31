@@ -2,7 +2,6 @@
 title: ส่วนที่ ๑ เอกสารเกี่ยวกับพระไตรปิฎก ในรัชกาลที่ ๑
 lang: th
 description: เอกสารจากพงศาวดารฉบับพระราชหัตถเลขา และพระสมุดคำประกาศเทวดา สังคายนา พ.ศ. ๒๓๓๑
-outline: [2, 3]
 prev: { text: 'ภาค ๒ — เกริ่นนำ', link: '/part-2-historical-documents/' }
 next: { text: 'ส่วนที่ ๒ เอกสารในรัชกาลที่ ๕', link: '/part-2-historical-documents/section-2/' }
 

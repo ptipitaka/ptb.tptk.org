@@ -2,7 +2,6 @@
 title: ชื่อสถานที่
 lang: th
 description: ดัชนีชื่อสถานที่สำคัญในพระไตรปิฎก — ภาค ๕ สารบัญค้นคำ พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'ชื่อบุคคล', link: '/word-index/persons/' }
 next: { text: 'ชื่อคัมภีร์', link: '/word-index/scriptures/' }
 searchKeywords:

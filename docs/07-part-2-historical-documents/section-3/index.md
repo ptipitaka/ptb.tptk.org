@@ -2,7 +2,6 @@
 title: ส่วนที่ ๓ เอกสารเกี่ยวกับพระไตรปิฎก ในรัชกาลที่ ๗
 lang: th
 description: รายงานการสร้างพระไตรปิฎกฉบับสยามรัฐ — จากราชกิจจานุเบกษา และเอกสารที่เกี่ยวเนื่อง
-outline: [2, 3]
 pageClass: ptb-page-historical-section-3
 prev: { text: 'ส่วนที่ ๒ เอกสารในรัชกาลที่ ๕', link: '/part-2-historical-documents/section-2/' }
 next: { text: 'ภาค ๓ ข้อความน่ารู้จากพระไตรปิฎก', link: '/part-3-tipitaka-selected-passages/' }

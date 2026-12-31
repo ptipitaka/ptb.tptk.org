@@ -2,7 +2,6 @@
 title: แผนภูมิขุททกนิกาย
 lang: th
 description: แผนภูมิขุททกนิกาย — ๑๕ คัมภีร์ ๙ เล่ม และลำดับฉบับพระไตรปิฎกฉบับประชาชน
-outline: [2, 6]
 prev: { text: 'เล่ม ๒๔ ทสก - เอกาทสกนิบาต', link: '/part-4-tipitaka-digest/sutta-pitaka/anguttara-nikaya/vol-24' }
 next: { text: 'เล่ม ๒๕ ขุททกปาฐะ ธัมมปทคาถา อุทาน อิติวุตตกะ สุตตนิบาต', link: '/part-4-tipitaka-digest/sutta-pitaka/khuddaka-nikaya/vol-25' }
 searchKeywords:

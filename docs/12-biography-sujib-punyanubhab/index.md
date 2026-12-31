@@ -2,7 +2,6 @@
 title: ประวัติสังเขป อาจารย์สุชีพ ปุญญานุภาพ
 lang: th
 description: ประวัติสังเขป อาจารย์สุชีพ ปุญญานุภาพ — พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 6]
 prev: { text: 'ภาค ๕ สารบัญค้นคำ', link: '/word-index/' }
 next: { text: 'คณะทำงาน', link: '/working-committee/' }
 searchKeywords:

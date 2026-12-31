@@ -2,7 +2,6 @@
 title: ภาพการสังคายนา
 lang: th
 description: ภาพการสังคายนาครั้งสำคัญ ๗ ภาพ — พระไตรปิฎกฉบับสำหรับประชาชน
-outline: [2, 3]
 pageClass: ptb-page-buddhist-council-illustration
 
 searchKeywords:

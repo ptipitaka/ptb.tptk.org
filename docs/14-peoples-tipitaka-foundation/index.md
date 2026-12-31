@@ -2,7 +2,6 @@
 title: มูลนิธิพระไตรปิฎกเพื่อประชาชน
 lang: th
 description: มูลนิธิพระไตรปิฎกเพื่อประชาชน (PTF) — วัตถุประสงค์ ที่ตั้ง และช่องทางติดต่อ
-outline: [2, 6]
 prev: { text: 'คณะทำงาน', link: '/working-committee/' }
 next: { text: 'หน้าหลัก', link: '/' }
 searchKeywords:
