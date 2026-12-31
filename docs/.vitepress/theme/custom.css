@@ -1287,6 +1287,146 @@ body,
   border-color: var(--vp-c-brand-1);
 }
 
+.ptb-search-modes {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.25rem;
+  margin-right: 0.25rem;
+}
+
+.ptb-search-mode {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  padding: 0.1rem 0.45rem;
+  background: transparent;
+  color: var(--vp-c-text-2);
+  font-size: 0.75rem;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.ptb-search-mode[aria-pressed='true'] {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+
+.VPLocalSearchBox.ptb-hide-lexical ul.results:not(.ptb-vector-results),
+.VPLocalSearchBox.ptb-hide-lexical .no-results {
+  display: none;
+}
+
+.VPLocalSearchBox .ptb-vector-results {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.VPLocalSearchBox .ptb-vector-results .result {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 4px;
+  line-height: 1rem;
+  border: solid 2px var(--vp-local-search-result-border);
+  outline: none;
+  color: inherit;
+  text-decoration: none;
+}
+
+.VPLocalSearchBox .ptb-vector-results .result > div {
+  margin: 12px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.VPLocalSearchBox .ptb-vector-results .titles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 2px 0;
+}
+
+.VPLocalSearchBox .ptb-vector-results .title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.VPLocalSearchBox .ptb-vector-results .title.main {
+  font-weight: 500;
+}
+
+.VPLocalSearchBox .ptb-vector-results .title-icon {
+  opacity: 0.5;
+  font-weight: 500;
+  color: var(--vp-c-brand-1);
+}
+
+.VPLocalSearchBox .ptb-vector-results .ptb-low-score-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0.35rem;
+  padding: 0.05rem 0.4rem;
+  border: 1px solid var(--vp-c-warning-1, #c47b17);
+  border-radius: 999px;
+  color: var(--vp-c-warning-1, #c47b17);
+  font-size: 0.7rem;
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.VPLocalSearchBox .ptb-vector-results .result.selected {
+  border-color: var(--vp-local-search-result-selected-border);
+}
+
+.VPLocalSearchBox .ptb-vector-results .excerpt-wrapper {
+  position: relative;
+}
+
+.VPLocalSearchBox .ptb-vector-results .excerpt {
+  opacity: 50%;
+  pointer-events: none;
+  max-height: 140px;
+  overflow: hidden;
+  position: relative;
+  margin-top: 4px;
+}
+
+.VPLocalSearchBox .ptb-vector-results .result.selected .excerpt {
+  opacity: 1;
+}
+
+.VPLocalSearchBox .ptb-vector-results .excerpt .vp-doc {
+  font-size: 0.8rem;
+  line-height: 130%;
+}
+
+.VPLocalSearchBox .ptb-vector-results .excerpt-gradient-bottom,
+.VPLocalSearchBox .ptb-vector-results .excerpt-gradient-top {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  z-index: 1;
+}
+
+.VPLocalSearchBox .ptb-vector-results .excerpt-gradient-bottom {
+  bottom: -1px;
+  background: linear-gradient(transparent, var(--vp-local-search-result-bg));
+}
+
+.VPLocalSearchBox .ptb-vector-results .excerpt-gradient-top {
+  top: -1px;
+  background: linear-gradient(var(--vp-local-search-result-bg), transparent);
+}
+
 /* ตารางมาตรฐานทั้งไซต์ — ขนาดตัวอักษร ระยะ หัวตาราง จัดแนว และเส้นขอบชุดเดียวกัน */
 .vp-doc table {
   display: table;

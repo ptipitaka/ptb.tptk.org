@@ -30,3 +30,6 @@ worker/.wrangler/
 # Local scratch / one-off debug output (do not commit)
 /_debug_snip.txt
 scripts/debug_codes.txt
+
+# Generated AutoRAG upload chunks
+/data/autorag-chunks/

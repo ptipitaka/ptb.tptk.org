@@ -4,6 +4,18 @@ export interface Env {
   EMBEDDING_MODEL: string
   EMBEDDING_DIMENSIONS: string
   SITE_ORIGIN: string
+  PTB_SEARCH: {
+    search(input: {
+      query?: string
+      messages?: { role: string; content: string }[]
+      ai_search_options?: {
+        retrieval?: {
+          retrieval_type?: 'vector' | 'keyword' | 'hybrid'
+          max_num_results?: number
+        }
+      }
+    }): Promise<unknown>
+  }
 }
 
 export interface ExpandRequest {
@@ -18,6 +30,11 @@ export interface EmbedRequest {
 export interface ChatRequest {
   question: string
   context: ChatContext[]
+}
+
+export interface SearchRequest {
+  query?: string
+  mode?: 'keyword' | 'semantic'
 }
 
 export interface ChatContext {

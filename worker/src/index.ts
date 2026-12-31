@@ -4,6 +4,7 @@ import { jsonResponse } from './utils/response'
 import { handleExpand } from './handlers/expand'
 import { handleEmbed } from './handlers/embed'
 import { handleChat } from './handlers/chat'
+import { handleSearch } from './handlers/search'
 
 export type { Env }
 
@@ -11,6 +12,7 @@ const routes: Record<string, (req: Request, env: Env, cors: Record<string, strin
   '/api/expand': handleExpand,
   '/api/embed': handleEmbed,
   '/api/chat': handleChat,
+  '/api/search': handleSearch,
 }
 
 export default {

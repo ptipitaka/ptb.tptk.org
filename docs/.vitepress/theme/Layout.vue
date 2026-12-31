@@ -2,6 +2,7 @@
 import DefaultTheme from 'vitepress/theme'
 import { onContentUpdated } from 'vitepress'
 import { nextTick } from 'vue'
+import SearchHybridPanel from './components/SearchHybridPanel.vue'
 
 const Layout = DefaultTheme.Layout
 
@@ -37,4 +38,5 @@ onContentUpdated(() => {
 
 <template>
   <Layout />
+  <SearchHybridPanel />
 </template>
